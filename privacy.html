@@ -1,0 +1,90 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Privacy · Seaglass</title>
+  <meta name="theme-color" content="#f4eee3">
+  <link rel="icon" href="icons/icon-32.png">
+  <link rel="stylesheet" href="tokens.css">
+  <link rel="stylesheet" href="site.css">
+</head>
+<body>
+  <header class="doc-top"><a href="index.html" class="brand" aria-label="Seaglass home"><img class="wm-light" src="wordmark.svg" alt="" width="140" height="36"><img class="wm-dark" src="wordmark-white.svg" alt="" width="140" height="36"></a></header>
+  <main class="doc">
+    <h1>Privacy policy</h1>
+    <p class="draft"><strong>Draft, 1 December 2026.</strong> Written to match what the Seaglass prototype does today. It has not been reviewed by a lawyer yet and may change before launch.</p>
+
+    <h2>The short version</h2>
+    <ul>
+      <li>Seaglass reads only what you point it at, and only when you ask: press <kbd>L</kbd> (or the desktop shortcut), tap the L on Android, or run the Seaglass shortcut on iPhone. It doesn’t watch your screen or browsing in the background.</li>
+      <li>Screenshots are read on your own device and never leave it. Instant cards (a word, its reading and meaning) are made on your device too, from a dictionary that ships with Seaglass: nothing is sent for them.</li>
+      <li>To make an AI lesson, up to 400 characters of the text you picked are sent to the AI service that writes the lesson, only when you ask for one. Nobody at Seaglass stores or reads that text.</li>
+      <li>Your vocabulary and progress live on your own device. An account is optional and only needed for friends and leagues.</li>
+      <li>No ads, no selling data, no tracking across sites. Usage counts are off unless you turn them on.</li>
+    </ul>
+
+    <h2>What Seaglass handles, and where it goes</h2>
+    <h3>The text you capture</h3>
+    <p>When you press <kbd>L</kbd>, Seaglass takes the sentence you selected (or the paragraph you’re in), at most 400 characters, plus the page’s title and site name (like youtube.com) so the lesson fits where you were, your level, and the words you already know so it doesn’t reteach them. It goes to the lesson engine you chose in Settings:</p>
+    <ul>
+      <li><strong>Seaglass’s free lessons:</strong> sent to our server (hosted on Supabase), which passes it to Anthropic’s Claude API to write the lesson and sends the lesson back. Our server doesn’t save or log the text. It records only that you used one of your free lessons that day.</li>
+      <li><strong>Your own Anthropic or OpenAI key:</strong> sent straight from your browser to that company, under your account with them. Seaglass’s servers aren’t involved.</li>
+      <li><strong>The Claude bridge on your computer:</strong> sent to a small program on your own machine, which uses your Claude sign-in. It logs only the time and how long the lesson took.</li>
+      <li><strong>Demo lessons:</strong> nothing leaves your device.</li>
+    </ul>
+    <p>Anthropic and OpenAI handle that text under their own terms and privacy policies.</p>
+    <p><strong>Instant cards</strong> are looked up on your device in dictionaries that ship with Seaglass (CC-CEDICT for Chinese, Wiktionary for German). Showing one sends nothing anywhere. The text goes to an AI service only if you then ask for a lesson.</p>
+    <p><strong>Screenshots:</strong> when an app doesn’t share its text, Seaglass reads it from the screen, on your device, and never sends or keeps the image. Only the picked text (at most 400 characters) is used, as above.</p>
+    <ul>
+      <li><strong>Mac:</strong> a screenshot of the window under the pointer, read by Apple’s on-device text recognition. Needs macOS’s Screen Recording permission.</li>
+      <li><strong>Windows:</strong> one frame of the screen under the pointer (Windows' screen-capture API), read by Windows' own text recognition.</li>
+      <li><strong>Android:</strong> while Seaglass is on, Android’s screen-capture session (you allow it each time, and Android shows its screen-sharing indicator). A frame is taken only when you tap or drop the L bubble, and read by text recognition built into the app.</li>
+      <li><strong>iPhone:</strong> the screenshot your Seaglass shortcut takes, read by Apple’s on-device text recognition.</li>
+    </ul>
+
+    <h3>On your device</h3>
+    <p>Your settings, saved words, one short context line per word, review schedule, lesson ratings, XP and streak are kept in your browser’s extension storage (or, in the web app, the browser’s local storage). Removing the extension or clearing site data deletes them.</p>
+    <p>Two things can hold the text you captured, only on your device and only for a while. A moment you save while offline waits there until Seaglass can pick its words, and is then reduced to its one context line. The last lesson you started is kept for up to a day so you can finish it if the tab closes. Settings → Delete all data removes both.</p>
+    <p>When something goes wrong, Seaglass keeps a short note of the error on your device (Settings → Problems). It’s scrubbed of anything you read, words, emails and keys, and it’s never sent anywhere unless you copy or email it yourself.</p>
+
+    <h3>If you make an account</h3>
+    <p>Friends and leagues need an account. We keep:</p>
+    <ul>
+      <li>your email address and sign-in details (handled by Supabase Auth);</li>
+      <li>a display name, your level, a friend code, XP, streak and league standing;</li>
+      <li>the Chinese words you’ve learned (characters, pinyin and meaning), which your friends can see;</li>
+      <li>words you choose to share, with an optional note you write yourself;</li>
+      <li>your friend list, and a count of free lessons used per day.</li>
+    </ul>
+    <p>We never upload the text you captured, your context lines, or where a word came from, unless you write it into a share note yourself.</p>
+
+    <h3>Usage counts, only if you turn them on</h3>
+    <p>Settings → Privacy → Share anonymous usage counts is off unless you switch it on. When it’s on, Seaglass sends numbers only: how many lessons of each kind, saves, reviews and ratings you did each day, with a random id for that browser that isn’t linked to your account. Never text, words, pages or sources. We use them to see whether people keep coming back. Turning the switch off deletes what that browser sent.</p>
+
+    <h3>The waitlist</h3>
+    <p>If you join the waitlist we keep your email, the date, and which link you came from. We use it only to invite you, and delete it if you ask.</p>
+
+    <h2>Your choices</h2>
+    <ul>
+      <li><strong>See your data:</strong> Friends &amp; leagues → Export my data gives you everything our server holds about you, as a file.</li>
+      <li><strong>Delete your account:</strong> Friends &amp; leagues → Delete my account removes your account and everything linked to it from our server straight away.</li>
+      <li><strong>Your device’s data:</strong> Settings → Export as JSON downloads your words and progress; Settings can also delete them.</li>
+      <li><strong>Use Seaglass without an account:</strong> everything except friends and leagues works signed out.</li>
+    </ul>
+
+    <h2>Who we share it with</h2>
+    <p>Only the services that run Seaglass: Supabase (database, sign-in and the lesson server) and Anthropic (writing lessons). We don’t sell personal data or share it for advertising.</p>
+
+    <h2>Security</h2>
+    <p>Data is encrypted in transit. Our database allows each person to reach only their own data and what their friends are meant to see. The technical details are in our threat model.</p>
+
+    <h2>Children</h2>
+    <p>Seaglass isn’t meant for children under 13, and we don’t knowingly collect their data.</p>
+
+    <h2>Changes and contact</h2>
+    <p>If this policy changes we’ll update the date above and, for anything significant, tell account holders by email. Questions: <a href="mailto:tryseaglass@gmail.com">tryseaglass@gmail.com</a>.</p>
+  </main>
+  <footer class="foot"><a href="index.html">Home</a> · <a href="terms.html">Terms</a></footer>
+</body>
+</html>

@@ -1,0 +1,5 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 200 200" role="img" aria-labelledby="t">
+  <title id="t">Seaglass</title>
+  <defs><linearGradient id="mk-p" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cdefe7"/><stop offset=".45" stop-color="#7cc7b8"/><stop offset="1" stop-color="#4fa8e8"/></linearGradient></defs>
+  <g transform="translate(8 8) scale(0.9200)"><g transform="rotate(-10 100 100)"><path d="M100 19C156 19 188 56 184 106C181 156 144 184 97 181C50 178 16 150 16 103C16 53 50 19 100 19Z" fill="url(#mk-p)"/><path d="M16 103C16 150 50 178 97 181C144 184 181 156 184 106C176 146 142 166 99 165C58 164 26 142 16 103Z" fill="#24695c" opacity=".32"/><path d="M100 19C156 19 188 56 184 106C181 156 144 184 97 181C50 178 16 150 16 103C16 53 50 19 100 19Z" fill="none" stroke="#1e5fa8" stroke-opacity=".4" stroke-width="7"/><path d="M54 74C63 53 80 42 101 40" fill="none" stroke="#ffffff" stroke-width="15" stroke-linecap="round" opacity=".95"/><path d="M144 47C145.71 60.3 149.7 64.29 163 66C149.7 67.71 145.71 71.7 144 85C142.29 71.7 138.3 67.71 125 66C138.3 64.29 142.29 60.3 144 47Z" fill="#ffffff"/></g></g>
+</svg>

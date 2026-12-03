@@ -1,0 +1,15 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 12 651 167" role="img" aria-labelledby="t">
+  <title id="t">Seaglass</title>
+  <defs><linearGradient id="sg-p" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#cdefe7"/><stop offset=".45" stop-color="#7cc7b8"/><stop offset="1" stop-color="#4fa8e8"/></linearGradient></defs>
+  <g transform="translate(6 24) scale(0.6400)"><g transform="rotate(-10 100 100)"><path d="M100 19C156 19 188 56 184 106C181 156 144 184 97 181C50 178 16 150 16 103C16 53 50 19 100 19Z" fill="url(#sg-p)"/><path d="M16 103C16 150 50 178 97 181C144 184 181 156 184 106C176 146 142 166 99 165C58 164 26 142 16 103Z" fill="#24695c" opacity=".32"/><path d="M100 19C156 19 188 56 184 106C181 156 144 184 97 181C50 178 16 150 16 103C16 53 50 19 100 19Z" fill="none" stroke="#1e5fa8" stroke-opacity=".4" stroke-width="7"/><path d="M54 74C63 53 80 42 101 40" fill="none" stroke="#ffffff" stroke-width="15" stroke-linecap="round" opacity=".95"/><path d="M144 47C145.71 60.3 149.7 64.29 163 66C149.7 67.71 145.71 71.7 144 85C142.29 71.7 138.3 67.71 125 66C138.3 64.29 142.29 60.3 144 47Z" fill="#ffffff"/></g></g>
+  <g fill="none" stroke="#1e5fa8" stroke-width="14" stroke-linecap="round" stroke-linejoin="round">
+    <path d="M199.2 61.8C192.7 48.8 149 46 149.5 68.3C150.1 88.4 202.5 81.2 202.5 103.6C202.5 128 158.7 128 150.9 112.2"/>
+    <path d="M226 100H274A24 23 0 1 0 268.4 114.8"/>
+    <path d="M297 100A24 23 0 1 0 345 100A24 23 0 1 0 297 100ZM345 77V123"/>
+    <path d="M368 100A24 23 0 1 0 416 100A24 23 0 1 0 368 100ZM416 77V136A24 21 0 0 1 371.2 146.5"/>
+    <path d="M439 45V123"/>
+    <path d="M462 100A24 23 0 1 0 510 100A24 23 0 1 0 462 100ZM510 77V123"/>
+    <path d="M568.3 83.9C563.8 75.6 533 73.8 533.4 88C533.8 100.9 570.6 96.3 570.6 110.6C570.6 126.2 539.8 126.2 534.3 116.1"/>
+    <path d="M629.3 83.9C624.8 75.6 594 73.8 594.4 88C594.8 100.9 631.6 96.3 631.6 110.6C631.6 126.2 600.8 126.2 595.3 116.1"/>
+  </g>
+</svg>

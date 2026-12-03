@@ -1,0 +1,237 @@
+/* Generated from src/components.js by scripts/tokens.mjs. Do not edit by hand. */
+/* ---------- Buttons: a solid face on a darker tumbled bottom edge; pressing sinks the face. */
+.btn { --edge: var(--accent-edge); --face: var(--accent); --ink: var(--accent-fg); --drop: 5px;
+  all: unset; box-sizing: border-box; position: relative; display: inline-flex; align-items: center; justify-content: center; gap: 8px;
+  min-height: 50px; padding: 12px 22px; margin-bottom: var(--drop); border-radius: var(--radius-btn); cursor: pointer; user-select: none;
+  font: var(--weight-heavy) var(--text-base)/1.2 var(--font-ui); letter-spacing: .01em; text-align: center;
+  background: var(--face); color: var(--ink);
+  box-shadow: 0 var(--drop) 0 var(--edge), inset 0 1.5px 0 var(--sheen), inset 0 -3px 0 rgba(0,0,0,.12), 0 12px 18px -12px var(--glass-shade);
+  transform: translateY(0); transition: transform .08s ease-out, box-shadow .08s ease-out, filter .15s; }
+/* The face's only highlight is the 1.5px inset line along its top edge (no streak). */
+@media (hover: hover) { .btn:hover { filter: brightness(1.06); } } /* hover only where there is a pointer: taps would flash it */
+.btn:active, .btn[aria-pressed="true"].is-pressing { transform: translateY(var(--drop));
+  box-shadow: 0 0 0 var(--edge), inset 0 1.5px 0 var(--sheen), inset 0 -3px 0 rgba(0,0,0,.12); }
+.btn:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.btn[disabled], .btn[aria-disabled="true"] { --face: var(--soft); --ink: var(--muted); --edge: var(--line);
+  background: var(--face); cursor: default; filter: none; box-shadow: 0 var(--drop) 0 var(--edge); }
+.btn[disabled]:active { transform: none; box-shadow: 0 var(--drop) 0 var(--edge); }
+/* Only the main action is raised; secondary buttons are flat, one tonal step off the card. */
+.btn-secondary { --face: var(--card); --ink: var(--fg); --edge: transparent; --drop: 0px; border: 1.5px solid var(--line); background: var(--face);
+  box-shadow: none; }
+.btn-secondary:active { transform: none; box-shadow: none; background: var(--soft); }
+@media (hover: hover) { .btn-secondary:hover { filter: none; background: var(--soft); } }
+.btn-good { --face: var(--good); --ink: var(--good-fg); --edge: var(--good-edge); }
+.btn-bad { --face: var(--bad); --ink: var(--bad-fg); --edge: var(--bad-edge); }
+/* Destructive but rare (delete data, delete account): a secondary button with red text. */
+.btn-secondary.btn-danger { --ink: var(--bad); border-color: color-mix(in srgb, var(--bad) 35%, var(--line)); }
+.btn-ghost { --face: transparent; --ink: var(--accent); --edge: transparent; --drop: 0px; background: transparent; box-shadow: none; }
+.btn-ghost:active { transform: none; box-shadow: none; }
+.btn-block { display: flex; width: 100%; }
+.btn-sm { --drop: 4px; min-height: 36px; padding: 8px 15px; border-radius: var(--radius-btn-sm); font-size: var(--text-sm); }
+.btn-icon { min-width: 50px; padding: 12px; }
+
+/* Answer tiles: big, glassy, pick one. State shows by colour, icon and text, never colour alone. */
+.tile { all: unset; box-sizing: border-box; display: flex; align-items: center; gap: 12px; width: 100%;
+  min-height: 54px; padding: 12px 16px; margin-bottom: 4px; border-radius: var(--radius-pebble-sm); cursor: pointer;
+  border: 2px solid var(--line); box-shadow: 0 4px 0 var(--line-edge), inset 0 2px 0 var(--glass-hi); background: var(--card); color: var(--fg);
+  font: var(--weight-semibold) var(--text-base)/1.35 var(--font-ui); transition: transform .08s, box-shadow .08s, border-color .15s; }
+@media (hover: hover) { .tile:hover { border-color: var(--brand); } }
+.tile:active { transform: translateY(4px); box-shadow: 0 0 0 var(--line-edge); }
+.tile:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.tile[aria-checked="true"], .tile.is-selected { border-color: var(--accent); background: var(--tint-1); box-shadow: 0 4px 0 var(--accent); }
+.tile.is-right { border-color: var(--good); background: var(--good-bg); color: var(--good); box-shadow: 0 4px 0 var(--good); }
+.tile.is-wrong { border-color: var(--bad); background: var(--bad-bg); color: var(--bad); box-shadow: 0 4px 0 var(--bad); }
+.tile .key { flex: none; display: inline-grid; place-items: center; width: 26px; height: 26px; border-radius: 8px 9px 7px 9px;
+  border: 2px solid var(--line); color: var(--muted); font-size: var(--text-xs); font-weight: var(--weight-heavy); }
+.tile.is-right .key { background: var(--good); border-color: var(--good); color: var(--good-fg); }
+.tile.is-wrong .key { background: var(--bad); border-color: var(--bad); color: var(--bad-fg); }
+
+/* ---------- Cards: frosted glass. Solid where backdrop-filter is missing (and in the lesson overlay). */
+.card { position: relative; background: var(--card); color: var(--fg); border: 1px solid var(--line); border-radius: var(--radius-pebble); padding: 18px;
+  box-shadow: none; }
+.card-tint { background: var(--tint-1); border-color: var(--tint-2); }
+.card-title { margin: 0 0 6px; font: var(--weight-heavy) var(--text-lg)/1.25 var(--font-ui); }
+
+/* ---------- Inputs */
+.field { display: grid; gap: 6px; margin: 14px 0; }
+.field > label, .field-label { font-weight: var(--weight-semibold); font-size: var(--text-sm); margin: 0; }
+.input { box-sizing: border-box; width: 100%; min-height: 48px; padding: 12px 14px; border-radius: var(--radius-btn-sm);
+  border: 2px solid var(--line); background: var(--card); color: var(--fg); font: 16px/1.3 var(--font-ui); /* 16px: iOS zooms in on anything smaller */
+  box-shadow: inset 0 2px 0 var(--glass-lo); }
+@media (hover: hover) { .input:hover { border-color: var(--line-edge); } }
+.input:focus-visible { outline: 3px solid var(--focus); outline-offset: 1px; border-color: var(--accent); }
+.input::placeholder { color: var(--muted); }
+.input[aria-invalid="true"] { border-color: var(--bad); }
+.field-help { color: var(--muted); font-size: var(--text-sm); }
+.field-error { color: var(--bad); font-size: var(--text-sm); font-weight: var(--weight-semibold); }
+
+/* ---------- Switch: a real checkbox with role="switch", so keyboard and screen readers just work. */
+.switch { display: flex; align-items: center; justify-content: space-between; gap: 16px; min-height: 48px; cursor: pointer; }
+.switch input { appearance: none; -webkit-appearance: none; flex: none; position: relative; margin: 0; cursor: pointer;
+  width: 52px; height: 32px; border-radius: 99px; background: var(--line); border: 2px solid var(--line-edge);
+  box-shadow: inset 0 2px 3px var(--glass-lo); transition: background .15s; }
+.switch input::after { content: ""; position: absolute; top: 2px; left: 2px; width: 24px; height: 24px; border-radius: 48% 52% 45% 55% / 55% 48% 52% 45%;
+  background: var(--card); box-shadow: 0 2px 0 var(--glass-drop), 0 1px 3px rgba(0,0,0,.3), inset 0 1.5px 0 var(--glass-hi); transition: transform .15s; }
+.switch input:checked { background: var(--accent); border-color: var(--accent-edge); }
+.switch input:checked::after { transform: translateX(20px); }
+.switch input:focus-visible { outline: 3px solid var(--focus); outline-offset: 2px; }
+.switch input:disabled { opacity: .5; cursor: default; }
+
+/* ---------- Progress: a thick track; the fill runs from sea glass to the accent, with a highlight stripe. */
+.progress { position: relative; height: 16px; border-radius: 99px; background: var(--line); overflow: hidden;
+  box-shadow: inset 0 2px 0 var(--glass-lo); }
+.progress > .fill { height: 100%; width: var(--value, 0%); border-radius: 99px; background: linear-gradient(90deg, var(--brand), var(--accent));
+  transition: width .35s cubic-bezier(.2,.8,.2,1); }
+.progress > .fill::after { content: ""; display: block; margin: 4px 8px 0; height: 4px; border-radius: 99px; background: var(--sheen); }
+.progress-good > .fill { background: linear-gradient(90deg, var(--brand), var(--good)); }
+.progress-sm { height: 10px; }
+.progress-sm > .fill::after { display: none; }
+
+/* Ring (daily goal): an SVG circle whose stroke-dasharray is set from the value. */
+.ring { --size: 64px; width: var(--size); height: var(--size); }
+.ring circle { fill: none; stroke-width: 9; }
+.ring .track { stroke: var(--line); }
+.ring .value { stroke: var(--accent); stroke-linecap: round; transform: rotate(-90deg); transform-origin: center; transition: stroke-dashoffset .4s; }
+
+/* ---------- Badges and chips */
+.badge { display: inline-flex; align-items: center; gap: 4px; padding: 3px 10px; border-radius: 9px 11px 8px 11px / 10px 8px 11px 9px;
+  font: var(--weight-heavy) var(--text-xs)/1.4 var(--font-ui); background: var(--soft); color: var(--muted); box-shadow: inset 0 -2px 0 var(--glass-lo); }
+.badge-accent { background: var(--tint-2); color: var(--accent-text); }
+.badge-good { background: var(--good-bg); color: var(--good); }
+.badge-bad { background: var(--bad-bg); color: var(--bad); }
+.badge-warn { background: var(--warn-bg); color: var(--warn-fg); }
+.badge-solid { background: var(--accent); color: var(--accent-fg); }
+.stat-chip { display: inline-flex; align-items: center; gap: 6px; font: var(--weight-heavy) var(--text-base)/1 var(--font-ui); color: var(--fg); }
+.stat-chip .icon { color: var(--accent); }
+/* Coral is the streak's colour, and only the streak's. */
+.stat-chip.streak .icon, .streak-icon { color: var(--streak-text); }
+
+/* ---------- Avatars: initials on a sea-glass pebble, a stable colour per person (see social/client/ui.js). */
+.avatar { width: 40px; height: 40px; flex: none; border-radius: 48% 52% 45% 55% / 55% 48% 52% 45%; display: inline-grid; place-items: center;
+  font: var(--weight-heavy) var(--text-sm)/1 var(--font-ui); background: var(--tint-2); color: var(--accent-text);
+  box-shadow: inset 0 -3px 0 var(--glass-lo), inset 0 2px 0 var(--glass-hi); }
+.avatar.av-1 { background: var(--good-bg); color: var(--good); }
+.avatar.av-2 { background: var(--warn-bg); color: var(--warn-fg); }
+.avatar.av-3 { background: var(--soft); color: var(--fg); }
+.avatar-lg { width: 56px; height: 56px; font-size: var(--text-lg); }
+
+/* ---------- Lists of people (friends, league standings) */
+.people { list-style: none; margin: 0; padding: 0; display: grid; gap: 4px; }
+.person { display: flex; align-items: center; gap: 12px; padding: 6px 12px; border-radius: var(--radius-pebble-sm); border: 2px solid transparent; }
+.person .who { flex: 1; min-width: 0; }
+.person .who b { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
+.person .rank { width: 2ch; text-align: right; font-weight: var(--weight-heavy); color: var(--muted); }
+.person.is-me { background: var(--tint-1); border-color: var(--tint-2); box-shadow: 0 3px 0 var(--tint-2); }
+/* Zones show in the rank's colour and the divider lines between them; only your own row is filled. */
+.person.zone-up:not(.is-me), .person.zone-down:not(.is-me) { background: none; box-shadow: none; }
+.person.zone-up .rank { color: var(--good); }
+.person.zone-down .rank { color: var(--bad); }
+.zone-label { margin: 8px 0 0; font: var(--weight-heavy) var(--text-sm)/1.4 var(--font-ui); }
+.zone-label.up { color: var(--good); }
+.zone-label.down { color: var(--bad); }
+.word-chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
+.word-chip { padding: 2px 8px; border-radius: 7px 8px 6px 8px; background: var(--soft); font: var(--text-sm)/1.4 var(--font-zh); }
+
+/* ---------- Word types: one colour per kind of word, everywhere (packages/core/wordtype.js).
+   .wt-noun etc. set --wt (shapes: underlines, pebbles) and --wt-text (the word, its label). */
+.wt-noun { --wt: var(--noun); --wt-text: var(--noun-text); }
+.wt-verb { --wt: var(--verb); --wt-text: var(--verb-text); }
+.wt-adj { --wt: var(--adj); --wt-text: var(--adj-text); }
+.wt-adv { --wt: var(--adv); --wt-text: var(--adv-text); }
+.wt-small { --wt: var(--small); --wt-text: var(--small-text); }
+.wt-other { --wt: var(--muted); --wt-text: var(--muted); }
+.word-chip[class*="wt-"] { display: inline-flex; align-items: center; gap: 5px; padding: 3px 9px 3px 5px; color: var(--wt-text);
+  background: color-mix(in srgb, var(--wt) 10%, var(--card)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--wt) 30%, transparent); }
+.word-chip[class*="wt-"] .muted { color: var(--muted); }
+.word-chip .pebble-glass { flex: none; }
+.wt-word { color: var(--wt-text, inherit); }
+.u-wt { text-decoration: underline 3px var(--wt); text-underline-offset: 5px; text-decoration-skip-ink: none; }
+.wt-badge { display: inline-flex; align-items: center; gap: 4px; font: var(--weight-heavy) var(--text-xs)/1 var(--font-ui); color: var(--wt-text);
+  background: color-mix(in srgb, var(--wt) 12%, var(--card)); border-radius: 8px 9px 7px 9px; padding: 4px 8px 4px 5px; box-shadow: inset 0 0 0 1.5px color-mix(in srgb, var(--wt) 40%, transparent); }
+.pebble-glass { display: inline-block; vertical-align: middle; overflow: visible; }
+.pips { display: inline-flex; gap: 2px; }
+.pips i { width: 7px; height: 7px; border-radius: 2px 3px 2px 3px; background: color-mix(in srgb, var(--wt, var(--brand)) 14%, var(--card)); box-shadow: inset 0 0 0 1px color-mix(in srgb, var(--wt, var(--brand)) 45%, transparent); }
+.pips i.on { background: var(--wt, var(--good)); box-shadow: none; }
+.freeze-badge { display: inline-flex; align-items: center; gap: 2px; padding: 2px 6px 2px 4px; border-radius: 8px 9px 7px 9px; background: var(--soft); color: var(--fg);
+  font: var(--weight-heavy) var(--text-xs)/1 var(--font-ui); box-shadow: inset 0 0 0 1.5px var(--line); }
+/* Ice, not the theme accent: under Ember the accent is red and the flake read as an error. */
+.freeze-badge .icon { color: var(--noun-text); }
+.at-risk { box-shadow: 0 0 0 2px var(--streak); animation: at-risk 1.8s ease-in-out infinite; border-radius: 12px; }
+@keyframes at-risk { 0%, 100% { box-shadow: 0 0 0 2px var(--streak), 0 0 0 0 color-mix(in srgb, var(--streak) 50%, transparent); } 60% { box-shadow: 0 0 0 2px var(--streak), 0 0 0 7px transparent; } }
+.code-big { font: var(--weight-heavy) var(--text-2xl)/1 var(--font-mono); letter-spacing: .12em; color: var(--accent-text); }
+
+/* ---------- Offline banner (src/states.js) */
+.offline-banner { position: sticky; top: 0; z-index: 6; padding: 10px 16px; text-align: center;
+  background: var(--warn-bg); color: var(--warn-fg); font: var(--weight-semibold) var(--text-sm)/1.4 var(--font-ui); }
+
+/* ---------- Toasts: announced politely; put them in a role="status" region. */
+.toasts { position: fixed; left: 50%; bottom: 24px; transform: translateX(-50%); display: grid; gap: 8px; z-index: 10; width: min(92vw, 420px); }
+.toast { display: flex; align-items: center; gap: 10px; padding: 12px 16px; border-radius: var(--radius-pebble-sm);
+  background: var(--fg); color: var(--bg); font: var(--weight-semibold) var(--text-sm)/1.35 var(--font-ui);
+  box-shadow: 0 4px 0 var(--glass-drop), 0 12px 28px -8px var(--glass-shade); animation: toast-in .25s var(--ease-pop); }
+.toast-good { background: var(--good); color: var(--good-fg); }
+.toast-bad { background: var(--bad); color: var(--bad-fg); }
+.toast .btn-ghost { --ink: currentColor; margin-left: auto; min-height: 32px; padding: 4px 8px; text-decoration: underline; }
+@keyframes toast-in { from { opacity: 0; transform: translateY(8px); } }
+
+/* ---------- Feedback bar: the bottom of a lesson turns jade or red after "Check", and Glint reacts. */
+.feedback { display: grid; gap: 12px; padding: 16px; border-radius: var(--radius-pebble); background: var(--soft); }
+.feedback.is-right { background: var(--good-bg); color: var(--good); box-shadow: inset 0 3px 0 var(--good); }
+.feedback.is-wrong { background: var(--bad-bg); color: var(--bad); box-shadow: inset 0 3px 0 var(--bad); }
+.feedback .title { display: flex; align-items: center; gap: 8px; font: var(--weight-heavy) var(--text-lg)/1.2 var(--font-ui); }
+.feedback .title .glint { width: 52px; height: 52px; margin: -6px 2px -6px 0; animation: glint-in .5s .05s var(--ease-pop) both; }
+.feedback .title .fb-shell { display: inline-flex; animation: glint-in .5s .05s var(--ease-pop) both; }
+.feedback .detail { color: var(--fg); font-size: var(--text-sm); }
+
+/* ---------- Glint, the mascot (src/glint.js): happy bobs and blinks, cheer bounces and sparkles, hmm tilts. */
+.glint { display: block; flex: none; overflow: visible; }
+.glint .g-body { transform-origin: 60px 108px; }
+.glint--happy .g-body { animation: g-bob 3.8s ease-in-out infinite; }
+.glint--happy .g-eyes { transform-origin: 60px 60px; animation: g-blink 5.2s infinite; }
+.glint .g-tw, .glint .g-sp { transform-box: fill-box; transform-origin: center; animation: g-tw 2.6s ease-in-out infinite; }
+.glint .g-sp { animation-duration: 1.4s; }
+.glint .g-sp.s2 { animation-delay: .35s; } .glint .g-sp.s3 { animation-delay: .7s; } .glint .g-sp.s4 { animation-delay: 1.05s; }
+.glint--cheer .g-body { animation: g-bounce .95s ease-in-out infinite; }
+.glint--cheer .g-shadow { transform-origin: 60px 116px; animation: g-shadow .95s ease-in-out infinite; }
+.glint--hmm .g-body { animation: g-tilt 3.4s ease-in-out infinite; }
+.glint .g-dots circle { animation: g-dot 1.5s ease-in-out infinite; }
+.glint .g-dots circle:nth-child(2) { animation-delay: .2s; } .glint .g-dots circle:nth-child(3) { animation-delay: .4s; }
+@keyframes g-bob { 0%, 100% { transform: translateY(0) rotate(-2deg); } 50% { transform: translateY(-4px) rotate(2deg); } }
+@keyframes g-blink { 0%, 92%, 100% { transform: scaleY(1); } 95% { transform: scaleY(.1); } }
+@keyframes g-tw { 0%, 100% { transform: scale(.55) rotate(0); opacity: .55; } 50% { transform: scale(1.15) rotate(45deg); opacity: 1; } }
+@keyframes g-bounce { 0%, 100% { transform: translateY(0) scale(1.05, .94); } 20% { transform: translateY(-4px) scale(.96, 1.05); } 50% { transform: translateY(-16px) rotate(4deg); } 80% { transform: translateY(0) scale(1.02, .98); } }
+@keyframes g-shadow { 0%, 100% { transform: scale(1); opacity: .13; } 50% { transform: scale(.7); opacity: .06; } }
+@keyframes g-tilt { 0%, 100% { transform: rotate(-3deg); } 50% { transform: rotate(-8deg) translateY(2px); } }
+@keyframes g-dot { 0%, 100% { opacity: .3; transform: translateY(0); } 50% { opacity: 1; transform: translateY(-3px); } }
+@keyframes glint-in { from { opacity: 0; transform: translateY(10px) scale(.6); } }
+
+/* ---------- Skeleton (loading) */
+/* Loading placeholders wait 200ms before fading in, so a fast load never flashes one. */
+@keyframes sg-appear { from { opacity: 0; } }
+.skeleton-wrap { animation: sg-appear 160ms ease-out 200ms both; }
+.skeleton { border-radius: 10px 12px 9px 12px; background: linear-gradient(90deg, var(--soft), var(--line), var(--soft)); background-size: 200% 100%;
+  animation: shimmer 1.2s linear infinite; min-height: 14px; }
+@keyframes shimmer { to { background-position: -200% 0; } }
+
+/* ---------- Motion: a pop for a right answer, a shake for a wrong one, a living streak flame. */
+.pop { animation: pop .4s var(--ease-pop); }
+@keyframes pop { 0% { transform: scale(1); } 40% { transform: scale(1.06); } 100% { transform: scale(1); } }
+.shake { animation: shake .3s ease-in-out; }
+@keyframes shake { 25% { transform: translateX(-4px); } 50% { transform: translateX(4px); } 75% { transform: translateX(-2px); } }
+.flame-live .icon, .icon.flame-live { transform-origin: 50% 90%; animation: flicker 1.6s ease-in-out infinite; }
+@keyframes flicker { 0%, 100% { transform: scale(1) rotate(0); } 30% { transform: scale(1.06, .96) rotate(-3deg); } 60% { transform: scale(.97, 1.05) rotate(2deg); } }
+
+/* All motion stops under the system setting or the in-app "Reduce motion" switch (data-motion="reduce"). */
+@media (prefers-reduced-motion: reduce) {
+  .btn, .tile, .progress > .fill, .switch input, .switch input::after, .ring .value { transition: none; }
+  .toast, .skeleton, .pop, .shake, .flame-live .icon, .icon.flame-live, .at-risk { animation: none; }
+  .glint, .glint * { animation: none !important; }
+}
+[data-motion="reduce"] .btn, [data-motion="reduce"] .tile, [data-motion="reduce"] .progress > .fill,
+[data-motion="reduce"] .switch input, [data-motion="reduce"] .switch input::after { transition: none; }
+[data-motion="reduce"] .btn:active, [data-motion="reduce"] .tile:active { transform: none; }
+[data-motion="reduce"] .toast, [data-motion="reduce"] .skeleton, [data-motion="reduce"] .pop, [data-motion="reduce"] .shake,
+[data-motion="reduce"] .flame-live .icon, [data-motion="reduce"] .icon.flame-live, [data-motion="reduce"] .at-risk { animation: none; }
+[data-motion="reduce"] .glint, [data-motion="reduce"] .glint * { animation: none !important; }
+/* Key hints are for keyboards. On a touch screen with no keyboard they're noise. */
+@media (hover: none) and (pointer: coarse) { .k, .tile .key, .kbd-hint { display: none !important; } }
