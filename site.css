@@ -54,14 +54,6 @@ a {
 .wm-dark {
   display: none !important;
 }
-@media (prefers-color-scheme: dark) {
-  .wm-light {
-    display: none !important;
-  }
-  .wm-dark {
-    display: block !important;
-  }
-}
 .top-link {
   color: var(--accent-text);
   font-weight: var(--weight-heavy);
