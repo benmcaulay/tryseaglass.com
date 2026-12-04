@@ -27,13 +27,14 @@
     </nav>
     <div class="hero-body">
       <div class="hero-copy">
-        <h1>Press <kbd>L</kbd> on anything you read or watch.</h1>
+        <h1>Press <button type="button" class="key-l" id="press-l" aria-describedby="try-hint">L</button> on anything you read or watch.</h1>
         <p class="lede">Seaglass turns that exact sentence into a two-minute lesson in Chinese or German, pitched just past what you already know. On your phone, Back Tap or share it to Seaglass.</p>
         <div class="hero-ctas">
           <a class="btn" href="#waitlist">Sign up for the beta</a>
           <a class="btn btn-secondary" href="demo.webm">Watch the 20-second demo</a>
         </div>
         <p class="hero-note">Chinese (HSK 1 to advanced) and German (A1 to C2). In your browser, on Mac and Windows, and on your phone.</p>
+        <p class="try-hint" id="try-hint">Try it here: tap the L. Or point at (or tap) any sentence on this page, or select a word, then press L.</p>
       </div>
       <div class="hero-art">
         <figure class="moment">
@@ -85,11 +86,11 @@
         <h2 id="jar-h">Every word lands in your jar</h2>
         <p>Each word keeps its colour everywhere, by what it is. Tap the jar to pour out today’s, this week’s or every word. Words that need a polish come back in spaced review until you’ve got them right two or three times.</p>
         <ul class="legend" aria-label="Word colours">
-          <li class="wt-noun"><img src="art/pebble-noun.svg" alt="" width="22" height="22"><b lang="zh-CN">公园</b> nouns</li>
-          <li class="wt-verb"><img src="art/pebble-verb.svg" alt="" width="22" height="22"><b lang="zh-CN">散步</b> verbs</li>
-          <li class="wt-adj"><img src="art/pebble-adj.svg" alt="" width="22" height="22"><b lang="de">warm</b> adjectives</li>
-          <li class="wt-adv"><img src="art/pebble-adv.svg" alt="" width="22" height="22"><b lang="zh-CN">越来越</b> adverbs</li>
-          <li class="wt-small"><img src="art/pebble-small.svg" alt="" width="22" height="22"><b lang="zh-CN">吧</b> small words</li>
+          <li class="wt-noun"><img src="art/pebble-noun.svg" alt="" width="22" height="22"><b>Nouns</b></li>
+          <li class="wt-verb"><img src="art/pebble-verb.svg" alt="" width="22" height="22"><b>Verbs</b></li>
+          <li class="wt-adj"><img src="art/pebble-adj.svg" alt="" width="22" height="22"><b>Adjectives</b></li>
+          <li class="wt-adv"><img src="art/pebble-adv.svg" alt="" width="22" height="22"><b>Adverbs</b></li>
+          <li class="wt-small"><img src="art/pebble-small.svg" alt="" width="22" height="22"><b>Small words</b></li>
         </ul>
       </div>
       <div class="story-art jar-art">
@@ -146,5 +147,6 @@
     <span>Seaglass. <a href="privacy.html">Privacy</a> and <a href="terms.html">Terms</a>. Questions: <a href="mailto:tryseaglass@gmail.com">tryseaglass@gmail.com</a></span>
   </footer>
   <script type="module" src="waitlist.js"></script>
+  <script type="module" src="try-l.js"></script>
 </body>
 </html>
