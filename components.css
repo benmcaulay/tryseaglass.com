@@ -120,15 +120,62 @@
 .person { display: flex; align-items: center; gap: 12px; padding: 6px 12px; border-radius: var(--radius-pebble-sm); border: 2px solid transparent; }
 .person .who { flex: 1; min-width: 0; }
 .person .who b { display: block; overflow: hidden; text-overflow: ellipsis; white-space: nowrap; }
-.person .rank { width: 2ch; text-align: right; font-weight: var(--weight-heavy); color: var(--muted); }
+.person .rank { flex: none; width: 28px; text-align: center; font-weight: var(--weight-heavy); color: var(--muted); }
+.person .rank-medal svg { display: block; margin: 0 auto; overflow: visible; }
 .person.is-me { background: var(--tint-1); border-color: var(--tint-2); box-shadow: 0 3px 0 var(--tint-2); }
 /* Zones show in the rank's colour and the divider lines between them; only your own row is filled. */
 .person.zone-up:not(.is-me), .person.zone-down:not(.is-me) { background: none; box-shadow: none; }
 .person.zone-up .rank { color: var(--good); }
 .person.zone-down .rank { color: var(--bad); }
-.zone-label { margin: 8px 0 0; font: var(--weight-heavy) var(--text-sm)/1.4 var(--font-ui); }
+.zone-label { display: flex; align-items: center; gap: 8px; margin: 8px 0 0; font: var(--weight-heavy) var(--text-sm)/1.4 var(--font-ui); }
+.zone-label svg { flex: none; overflow: visible; }
+.zone-label:first-child { margin-top: 0; }
 .zone-label.up { color: var(--good); }
 .zone-label.down { color: var(--bad); }
+
+/* ---------- League ranks (packages/social/client/ranks.js): each rank on a tablet of sea glass, the
+   seven of them as a ladder, and your climb. --rank is the league's colour, set by the page. */
+.tier-gem { flex: none; overflow: visible; }
+.league-hero { margin: -18px -18px 14px; padding: 18px 14px 14px; text-align: center; border-radius: inherit;
+  background: linear-gradient(180deg, color-mix(in srgb, var(--rank, var(--brand)) 16%, var(--card)) 0%, var(--card) 88%); }
+.league-hero p { margin: 4px 0 0; }
+.league-plate { display: block; margin: 0 auto; overflow: visible; animation: rank-bob 3.2s ease-in-out infinite; }
+@keyframes rank-bob { 50% { transform: translateY(-4px); } }
+.league-ends { font-weight: var(--weight-heavy); color: var(--muted); }
+/* Each stretch of path runs from the previous rank's middle to this one's (--ny nudges a rank so
+   its face or body sits on it) and blends from that rank's colour into this one, up to yours. */
+.ladder { --s: 44px; list-style: none; display: flex; align-items: flex-start; margin: 16px 0 0; padding: 0; isolation: isolate; }
+.step { position: relative; flex: 1 1 0; min-width: 0; display: flex; flex-direction: column; align-items: center;
+  font: var(--weight-heavy) 11px/1.2 var(--font-ui); color: var(--muted); }
+.step-path { position: absolute; z-index: 0; right: 50%; width: 100%; top: calc(var(--s) / 2 - 3px); height: 6px; border-radius: 99px; background: var(--soft); }
+.step-reached .step-path { background: linear-gradient(90deg, var(--from), var(--c)); }
+.step-art { position: relative; z-index: 1; width: var(--s); height: var(--s); }
+.step-art svg { display: block; width: 100%; height: 100%; overflow: visible; transform: translateY(calc(var(--s) * var(--ny, 0))); }
+.step-name { margin-top: 5px; white-space: nowrap; }
+.step-current { color: var(--fg); }
+.step-current .step-art { transform: scale(1.25); filter: drop-shadow(0 4px 6px rgb(13 36 49 / .14)); }
+.step-current .step-name { margin-top: 10px; }
+/* On a phone only your own rank is named; the others keep their names for screen readers. */
+@media (max-width: 460px) {
+  .ladder { --s: 36px; }
+  .step:not(.step-current) .step-name { position: absolute; width: 1px; height: 1px; overflow: hidden; clip: rect(0 0 0 0); white-space: nowrap; }
+}
+.climb { list-style: none; margin: 0; padding: 0; }
+.climb li { display: flex; align-items: center; gap: 14px; padding: 8px 0; border-bottom: 1px solid var(--line); }
+.climb li:last-child { border-bottom: 0; }
+.climb svg { flex: none; overflow: visible; }
+.climb-text { flex: 1; min-width: 0; display: grid; gap: 2px; }
+.climb-text b { font-size: var(--text-base); }
+.climb-locked b { color: var(--muted); font-weight: var(--weight-semibold); }
+.climb-now { margin-left: 6px; font-size: var(--text-xs); padding: 1px 8px; vertical-align: 2px; }
+.moved-up { margin-bottom: 12px; text-align: center; overflow: hidden;
+  background: radial-gradient(circle at 50% 30%, color-mix(in srgb, var(--rank, var(--brand)) 24%, var(--card)) 0, var(--card) 66%); }
+.moved-up .card-title { margin: 10px 0 4px; font-size: var(--text-xl); }
+.moved-up p.muted { margin: 0 0 14px; }
+.moved-up-plate { position: relative; display: block; margin: 0 auto; overflow: visible; animation: rank-pop .7s var(--ease-pop) both; }
+@keyframes rank-pop { from { transform: scale(.4) rotate(-12deg); opacity: 0; } }
+.moved-up-glass { position: absolute; inset: 0; pointer-events: none; }
+.moved-up-glass svg { position: absolute; animation: glint-in .6s var(--ease-pop) both; }
 .word-chips { display: flex; flex-wrap: wrap; gap: 4px; margin-top: 4px; }
 .word-chip { padding: 2px 8px; border-radius: 7px 8px 6px 8px; background: var(--soft); font: var(--text-sm)/1.4 var(--font-zh); }
 
@@ -226,6 +273,7 @@
   .btn, .tile, .progress > .fill, .switch input, .switch input::after, .ring .value { transition: none; }
   .toast, .skeleton, .pop, .shake, .flame-live .icon, .icon.flame-live, .at-risk { animation: none; }
   .glint, .glint * { animation: none !important; }
+  .league-plate, .moved-up-plate, .moved-up-glass svg { animation: none; }
 }
 [data-motion="reduce"] .btn, [data-motion="reduce"] .tile, [data-motion="reduce"] .progress > .fill,
 [data-motion="reduce"] .switch input, [data-motion="reduce"] .switch input::after { transition: none; }
@@ -233,5 +281,6 @@
 [data-motion="reduce"] .toast, [data-motion="reduce"] .skeleton, [data-motion="reduce"] .pop, [data-motion="reduce"] .shake,
 [data-motion="reduce"] .flame-live .icon, [data-motion="reduce"] .icon.flame-live, [data-motion="reduce"] .at-risk { animation: none; }
 [data-motion="reduce"] .glint, [data-motion="reduce"] .glint * { animation: none !important; }
+[data-motion="reduce"] .league-plate, [data-motion="reduce"] .moved-up-plate, [data-motion="reduce"] .moved-up-glass svg { animation: none; }
 /* Key hints are for keyboards. On a touch screen with no keyboard they're noise. */
 @media (hover: none) and (pointer: coarse) { .k, .tile .key, .kbd-hint { display: none !important; } }

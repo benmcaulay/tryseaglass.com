@@ -399,13 +399,17 @@ input[type="email"]:focus-visible {
   }
   .gems {
     padding: 14px 8px;
+    flex-wrap: wrap;
+    justify-content: center;
+    row-gap: 12px;
   }
   .gems li {
     font-size: var(--text-xs);
+    min-width: 56px;
   }
   .gems img {
-    width: 30px;
-    height: 30px;
+    width: 40px;
+    height: 40px;
   }
   .jar-glint {
     left: -40px;
