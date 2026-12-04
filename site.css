@@ -813,3 +813,9 @@ li {
     flex: 1 1 100%;
   }
 }
+
+/* The Chinese word on the instant card in WenKai, the app's kaiti hero face (tokens.css). */
+.tc-word:lang(zh-CN) {
+  font-family: var(--font-kai);
+  font-weight: 400;
+}
