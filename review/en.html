@@ -1,0 +1,805 @@
+<!doctype html>
+<html lang="zh-CN"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="robots" content="noindex"><title>Seaglass lesson review: English from Chinese</title>
+<style>
+:root { --fg: #143b4a; --muted: #56626a; --line: #d9e2e6; --card: #fff; --bg: #f4f1e8; --accent: #1e5fa8; --good: #1d7a46; --bad: #b3261e; }
+* { box-sizing: border-box; }
+body { margin: 0; background: var(--bg); color: var(--fg); font: 16px/1.5 system-ui, -apple-system, "PingFang SC", "Noto Sans SC", sans-serif; }
+main { max-width: 720px; margin: 0 auto; padding: 16px; }
+h1 { font-size: 1.4rem; margin: 8px 0; } h2 { font-size: 1.3rem; margin: 10px 0; font-weight: 600; }
+.intro, .lesson, .send { background: var(--card); border: 1px solid var(--line); border-radius: 14px; padding: 16px; margin: 0 0 16px; }
+.muted { color: var(--muted); } .num { font-weight: 700; }
+.w { font-weight: 700; } .r { color: var(--accent); } .pos { font-size: .8rem; color: var(--muted); border: 1px solid var(--line); border-radius: 6px; padding: 0 5px; }
+.cap { background: #f7f9fa; border-radius: 10px; padding: 10px; } .sent { border-left: 3px solid var(--line); padding-left: 10px; }
+.h { font-weight: 700; margin: 14px 0 4px; } .ex { border-top: 1px solid var(--line); padding-top: 6px; } .ex .k { font-size: .85rem; color: var(--muted); margin: 0; }
+li.right { color: var(--good); }
+.verdict { display: flex; gap: 10px; margin-top: 16px; flex-wrap: wrap; }
+button { font: inherit; min-height: 44px; padding: 8px 16px; border-radius: 10px; border: 2px solid var(--line); background: #fff; color: var(--fg); cursor: pointer; }
+button:focus-visible, textarea:focus-visible, input:focus-visible { outline: 3px solid var(--accent); outline-offset: 2px; }
+.verdict .ok[aria-pressed="true"] { background: var(--good); border-color: var(--good); color: #fff; }
+.verdict .bad[aria-pressed="true"] { background: var(--bad); border-color: var(--bad); color: #fff; }
+fieldset { border: 1px solid var(--line); border-radius: 10px; margin-top: 12px; } label { display: block; margin: 6px 0; }
+textarea, input[type=text] { width: 100%; font: inherit; padding: 8px; border: 1px solid var(--line); border-radius: 8px; }
+.bar { position: sticky; top: 0; background: var(--bg); padding: 8px 0; z-index: 1; font-weight: 600; }
+.lesson.done { border-color: var(--good); box-shadow: inset 4px 0 0 var(--good); }
+</style></head><body><main>
+<h1>Lesson review: English from Chinese · 课程审核：English</h1>
+<div class="intro">
+  <p>Thank you for helping. Each card below is a lesson Seaglass made from something on a screen. Is everything in it correct and natural? Mark each one, then send the answers at the bottom. · 谢谢你的帮助！下面每张卡片都是 Seaglass 根据屏幕上的内容生成的一节课。请判断内容是否正确、地道，逐一标记，最后把结果发给我们。</p>
+  <p class="muted">Your marks are kept in this browser until you send them. · 在发送之前，你的标记会保存在这个浏览器里。</p>
+  <label>Your name · 你的名字 <input type="text" id="who" autocomplete="name"></label>
+</div>
+<p class="bar" id="progress" aria-live="polite"></p>
+<article class="lesson" id="l1" data-key="e01:card">
+  <header><span class="num">1 / 40</span> <span class="muted">Quick card · 小卡片 · level · 水平 a1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Airport sign · maps.example.com):</span><br>Baggage claim and exit this way</p>
+  <h2><span class="w" lang="en-US">baggage claim</span> <span class="r">/ˈbæɡɪdʒ kleɪm/</span> <span class="m">行李提取处</span> <span class="pos">noun</span></h2>
+  <p class="sent"><span lang="en-US">Baggage claim and exit this way</span><br><span class="r">/ˈbæɡɪdʒ kleɪm ænd ˈɛɡzɪt ðɪs weɪ/</span><br>行李提取处和出口请走这边</p>
+  
+  <p class="h">Note · 说明</p><p>baggage 不可数,不说 baggages。this way 意思是“从这边走”。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. choice</p><p>在机场想取行李,应该跟着哪个标志走?</p><ol><li class="">Exit only</li><li class="">Gate change</li><li class="right">Baggage claim <b>answer · 答案</b></li></ol><p class="muted">Baggage claim 是机场里取行李的地方。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">baggage</span> <span class="r">/ˈbæɡɪdʒ/</span> <span class="m">行李</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">this way</span> <span class="r">/ðɪs weɪ/</span> <span class="m">这边走</span> <span class="pos">adv</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l2" data-key="e01:mini">
+  <header><span class="num">2 / 40</span> <span class="muted">Mini lesson · 小课 · level · 水平 a1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Airport sign · maps.example.com):</span><br>Baggage claim and exit this way</p>
+  <h2><span class="w" lang="en-US">baggage claim</span> <span class="r">/ˈbæɡɪdʒ kleɪm/</span> <span class="m">行李提取处</span> <span class="pos">noun</span></h2>
+  <p class="sent"><span lang="en-US">Baggage claim and exit this way</span><br><span class="r">/ˈbæɡɪdʒ kleɪm ænd ˈɛɡzɪt ðɪs weɪ/</span><br>行李提取处和出口由此去</p>
+  <p class="h">Parts · 拆分</p><ul><li><span class="w" lang="en-US">baggage</span> <span class="r">/ˈbæɡɪdʒ/</span> <span class="m">行李</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">claim</span> <span class="r">/kleɪm/</span> <span class="m">认领，领取</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">and</span> <span class="r">/ænd/</span> <span class="m">和</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">exit</span> <span class="r">/ˈɛɡzɪt/</span> <span class="m">出口</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">this way</span> <span class="r">/ðɪs weɪ/</span> <span class="m">这边走，由此去</span> <span class="pos">noun</span></li></ul>
+  <p class="h">Note · 说明</p><p>&quot;baggage claim&quot; 是固定搭配，要整体记住，意思是机场的“行李提取处”。注意 baggage 是不可数名词，不能说 a baggage 或 baggages。&quot;this way&quot; 意思是“这边走”，路标上很常见。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. listen</p><p>听一听，选出意思</p><p>Says · 朗读: <span lang="en-US">baggage claim</span></p><ol><li class="">出口</li><li class="right">行李提取处 <b>answer · 答案</b></li><li class="">售票处</li><li class="">登机口</li></ol><p class="muted">baggage claim 是机场的行李提取处。</p></div><div class="ex"><p class="k">2. choice</p><p>哪一个说法是正确的？</p><ol><li class="">I have a baggage.</li><li class="right">I have baggage. <b>answer · 答案</b></li><li class="">I have baggages.</li><li class="">I have two baggages.</li></ol><p class="muted">baggage 是不可数名词，不加 a，也不加 -s。</p></div><div class="ex"><p class="k">3. build</p><p>排列单词：“行李提取处由此去”</p><p>Tiles, in order · 词块（正确顺序）: Baggage | claim | this | way</p><p>Answer · 答案: Baggageclaimthisway</p><p class="muted">英语路标把地点放在前面，然后接 this way。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">baggage claim</span> <span class="r">/ˈbæɡɪdʒ kleɪm/</span> <span class="m">行李提取处</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">baggage</span> <span class="r">/ˈbæɡɪdʒ/</span> <span class="m">行李（不可数）</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">this way</span> <span class="r">/ðɪs weɪ/</span> <span class="m">这边走</span> <span class="pos">noun</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l3" data-key="e02:card">
+  <header><span class="num">3 / 40</span> <span class="muted">Quick card · 小卡片 · level · 水平 a1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Café menu · menu.example.com):</span><br>Iced latte, large. Add an extra shot for 75 cents.</p>
+  <h2><span class="w" lang="en-US">Add an extra shot</span> <span class="r">/æd ən ˈɛkstrə ʃɑt/</span> <span class="m">加一份浓缩(多加一份咖啡)</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">Iced latte, large. Add an extra shot for 75 cents.</span><br><span class="r">/aɪst ˈlɑteɪ, lɑrdʒ. æd ən ˈɛkstrə ʃɑt fɔr ˈsɛvənti faɪv sɛnts/</span><br>冰拿铁,大杯。加一份浓缩只要75美分。</p>
+  
+  <p class="h">Note · 说明</p><p>extra 以元音开头,所以用 an,不用 a:an extra shot。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. choice</p><p>选出正确的句子:</p><ol><li class="right">Add an extra shot. <b>answer · 答案</b></li><li class="">Add extra a shot.</li><li class="">Add a extra shot.</li></ol><p class="muted">extra 以元音音素开头,前面用 an。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">extra</span> <span class="r">/ˈɛkstrə/</span> <span class="m">额外的</span> <span class="pos">adj</span></li><li><span class="w" lang="en-US">shot</span> <span class="r">/ʃɑt/</span> <span class="m">一份浓缩咖啡</span> <span class="pos">noun</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l4" data-key="e02:mini">
+  <header><span class="num">4 / 40</span> <span class="muted">Mini lesson · 小课 · level · 水平 a1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Café menu · menu.example.com):</span><br>Iced latte, large. Add an extra shot for 75 cents.</p>
+  <h2><span class="w" lang="en-US">add an extra shot</span> <span class="r">/æd ən ˈɛkstrə ʃɑt/</span> <span class="m">加一份浓缩咖啡</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">Iced latte, large. Add an extra shot for 75 cents.</span><br><span class="r">/aɪst ˈlɑteɪ, lɑrdʒ. æd ən ˈɛkstrə ʃɑt fɔr ˈsɛvənti faɪv sɛnts/</span><br>冰拿铁，大杯。加一份浓缩咖啡另付75美分。</p>
+  <p class="h">Parts · 拆分</p><ul><li><span class="w" lang="en-US">add</span> <span class="r">/æd/</span> <span class="m">加</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">an</span> <span class="r">/ən/</span> <span class="m">一（个/份）</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">extra</span> <span class="r">/ˈɛkstrə/</span> <span class="m">额外的</span> <span class="pos">adj</span></li><li><span class="w" lang="en-US">shot</span> <span class="r">/ʃɑt/</span> <span class="m">一份浓缩咖啡</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">for</span> <span class="r">/fɔr/</span> <span class="m">以（价钱）</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">cents</span> <span class="r">/sɛnts/</span> <span class="m">美分（复数）</span> <span class="pos">noun</span></li></ul>
+  <p class="h">Note · 说明</p><p>这里用 an 不用 a，因为后面的 extra 以元音开头 /ɛ/。规则看发音，不看字母：an extra shot，但 a large latte。&quot;for + 价钱&quot;表示&quot;花多少钱&quot;，cents 用复数加 -s。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. listen</p><p>听一听，选出意思。</p><p>Says · 朗读: <span lang="en-US">Add an extra shot.</span></p><ol><li class="">75美元</li><li class="">大杯冰拿铁</li><li class="right">加一份浓缩咖啡 <b>answer · 答案</b></li><li class="">不要浓缩咖啡</li></ol><p class="muted">add an extra shot = 加一份浓缩咖啡。</p></div><div class="ex"><p class="k">2. choice</p><p>选择正确的词：I want ___ large latte.</p><ol><li class="right">a <b>answer · 答案</b></li><li class="">the s</li><li class="">an</li></ol><p class="muted">large 以辅音 /l/ 开头，所以用 a。</p></div><div class="ex"><p class="k">3. build</p><p>排列成句：加一份浓缩咖啡，75美分。</p><p>Tiles, in order · 词块（正确顺序）: Add | an | extra | shot | for | 75 cents</p><p>Answer · 答案: Addanextrashotfor75 cents</p><p class="muted">extra 以元音开头，用 an；价钱前用 for。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">extra</span> <span class="r">/ˈɛkstrə/</span> <span class="m">额外的</span> <span class="pos">adj</span></li><li><span class="w" lang="en-US">shot</span> <span class="r">/ʃɑt/</span> <span class="m">一份浓缩咖啡</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">add</span> <span class="r">/æd/</span> <span class="m">加</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">cent</span> <span class="r">/sɛnt/</span> <span class="m">美分</span> <span class="pos">noun</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l5" data-key="e03:card">
+  <header><span class="num">5 / 40</span> <span class="muted">Quick card · 小卡片 · level · 水平 a1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Chat with Amy · web.whatsapp.com):</span><br>Are you free this Saturday? Let's grab lunch.</p>
+  <h2><span class="w" lang="en-US">grab lunch</span> <span class="r">/ɡræb lʌntʃ/</span> <span class="m">随便吃个午饭</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">Are you free this Saturday? Let's grab lunch.</span><br><span class="r">/ɑr ju fri ðɪs ˈsætərdeɪ | lɛts ɡræb lʌntʃ/</span><br>这个星期六你有空吗?我们去吃个午饭吧。</p>
+  
+  <p class="h">Note · 说明</p><p>grab 在这里不是“抢”,而是“随意快速地吃”。Let's + 动词原形,表示“我们……吧”。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. choice</p><p>“Let's grab lunch.” 是什么意思?</p><ol><li class="">我们去抢午饭。</li><li class="right">我们去吃个午饭吧。 <b>answer · 答案</b></li><li class="">我昨天吃了午饭。</li></ol><p class="muted">grab lunch 是口语,意思是随便吃个午饭。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">grab</span> <span class="r">/ɡræb/</span> <span class="m">随便吃;抓取</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">free</span> <span class="r">/fri/</span> <span class="m">有空的</span> <span class="pos">adj</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l6" data-key="e03:mini">
+  <header><span class="num">6 / 40</span> <span class="muted">Mini lesson · 小课 · level · 水平 a1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Chat with Amy · web.whatsapp.com):</span><br>Are you free this Saturday? Let's grab lunch.</p>
+  <h2><span class="w" lang="en-US">grab lunch</span> <span class="r">/ɡræb lʌntʃ/</span> <span class="m">（随便）一起吃个午饭</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">Are you free this Saturday? Let's grab lunch.</span><br><span class="r">/ɑr ju fri ðɪs ˈsætərdeɪ? lɛts ɡræb lʌntʃ/</span><br>你这周六有空吗？我们一起吃个午饭吧。</p>
+  <p class="h">Parts · 拆分</p><ul><li><span class="w" lang="en-US">Are you free</span> <span class="r">/ɑr ju fri/</span> <span class="m">你有空吗</span> <span class="pos">adj</span></li><li><span class="w" lang="en-US">this Saturday</span> <span class="r">/ðɪs ˈsætərdeɪ/</span> <span class="m">这个周六</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">Let's</span> <span class="r">/lɛts/</span> <span class="m">我们……吧</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">grab</span> <span class="r">/ɡræb/</span> <span class="m">（口语）随便吃/拿</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">lunch</span> <span class="r">/lʌntʃ/</span> <span class="m">午饭</span> <span class="pos">noun</span></li></ul>
+  <p class="h">Note · 说明</p><p>&quot;grab&quot; 本义是&quot;抓&quot;，但 &quot;grab lunch&quot; 是口语固定搭配，意思是&quot;随便吃个午饭&quot;，很轻松随意。注意 lunch 前面不加 a 或 the：说 grab lunch，不说 grab a lunch。同样，&quot;this Saturday&quot; 前面也不用加 on。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. listen</p><p>听一听，选出意思：</p><p>Says · 朗读: <span lang="en-US">Let's grab lunch.</span></p><ol><li class="right">我们一起吃个午饭吧。 <b>answer · 答案</b></li><li class="">我们周六做午饭吧。</li><li class="">我不吃午饭。</li><li class="">我们去抓午饭吧。</li></ol><p class="muted">grab lunch 是&quot;随便吃个午饭&quot;，不是字面上的&quot;抓&quot;。</p></div><div class="ex"><p class="k">2. choice</p><p>哪一句是正确的？</p><ol><li class="">Let's grab the lunch.</li><li class="">Let's grab a lunch.</li><li class="">Let's grab lunches.</li><li class="right">Let's grab lunch. <b>answer · 答案</b></li></ol><p class="muted">lunch 在这个搭配里不加冠词，直接说 grab lunch。</p></div><div class="ex"><p class="k">3. build</p><p>排列单词：&quot;我们这周六一起吃个午饭吧。&quot;</p><p>Tiles, in order · 词块（正确顺序）: Let's | grab | lunch | this | Saturday</p><p>Answer · 答案: Let'sgrablunchthisSaturday</p><p class="muted">时间 this Saturday 放在句末，前面不用加 on。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">grab lunch</span> <span class="r">/ɡræb lʌntʃ/</span> <span class="m">随便吃个午饭</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">free</span> <span class="r">/fri/</span> <span class="m">有空的</span> <span class="pos">adj</span></li><li><span class="w" lang="en-US">let's</span> <span class="r">/lɛts/</span> <span class="m">我们……吧</span> <span class="pos">verb</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l7" data-key="e04:card">
+  <header><span class="num">7 / 40</span> <span class="muted">Quick card · 小卡片 · level · 水平 a1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (WeChat message · weixin.qq.com):</span><br>我明天下午有空，我们去喝咖啡吧。</p>
+  <h2><span class="w" lang="en-US">Let's go for coffee.</span> <span class="r">/lɛts ɡoʊ fɔr ˈkɔfi/</span> <span class="m">我们去喝咖啡吧。</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">I'm free tomorrow afternoon. Let's go for coffee.</span><br><span class="r">/aɪm fri təˈmɑroʊ ˌæftərˈnun lɛts ɡoʊ fɔr ˈkɔfi/</span><br>我明天下午有空,我们去喝咖啡吧。</p>
+  
+  <p class="h">Note · 说明</p><p>Let's + 动词原形,表示提议“我们……吧”。“有空”说 I'm free,不说 have free。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. build</p><p>把单词按顺序排列:我们去喝咖啡吧。</p><p>Tiles, in order · 词块（正确顺序）: Let's | go | for | coffee</p><p>Answer · 答案: Let'sgoforcoffee</p><p class="muted">Let's 后面接动词原形 go,再说 for coffee。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">Let's</span> <span class="r">/lɛts/</span> <span class="m">我们……吧</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">free</span> <span class="r">/fri/</span> <span class="m">有空的</span> <span class="pos">adj</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l8" data-key="e04:mini">
+  <header><span class="num">8 / 40</span> <span class="muted">Mini lesson · 小课 · level · 水平 a1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (WeChat message · weixin.qq.com):</span><br>我明天下午有空，我们去喝咖啡吧。</p>
+  <h2><span class="w" lang="en-US">Let's</span> <span class="r">/lɛts/</span> <span class="m">我们……吧（提建议）</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">I'm free tomorrow afternoon. Let's go for coffee.</span><br><span class="r">/aɪm fri təˈmɑroʊ ˌæftərˈnun | lɛts ɡoʊ fɔr ˈkɔfi/</span><br>我明天下午有空，我们去喝咖啡吧。</p>
+  <p class="h">Parts · 拆分</p><ul><li><span class="w" lang="en-US">I'm</span> <span class="r">/aɪm/</span> <span class="m">我是（I am 的缩写）</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">free</span> <span class="r">/fri/</span> <span class="m">有空的</span> <span class="pos">adj</span></li><li><span class="w" lang="en-US">tomorrow</span> <span class="r">/təˈmɑroʊ/</span> <span class="m">明天</span> <span class="pos">adv</span></li><li><span class="w" lang="en-US">afternoon</span> <span class="r">/ˌæftərˈnun/</span> <span class="m">下午</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">Let's</span> <span class="r">/lɛts/</span> <span class="m">我们……吧</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">go for coffee</span> <span class="r">/ɡoʊ fɔr ˈkɔfi/</span> <span class="m">去喝咖啡</span> <span class="pos">verb</span></li></ul>
+  <p class="h">Note · 说明</p><p>中文用&quot;我们……吧&quot;提建议，英语用&quot;Let's + 动词原形&quot;放在句首，如 Let's go。&quot;Let's&quot;是&quot;let us&quot;的缩写，后面的动词不加 -s、不加 to。另外，&quot;有空&quot;说 I'm free，不要说 I have free。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. listen</p><p>听一听，选出意思</p><p>Says · 朗读: <span lang="en-US">Let's go for coffee.</span></p><ol><li class="right">我们去喝咖啡吧。 <b>answer · 答案</b></li><li class="">你有空吗？</li><li class="">明天我去喝咖啡。</li><li class="">我喜欢喝咖啡。</li></ol><p class="muted">Let's go for coffee = 我们去喝咖啡吧。</p></div><div class="ex"><p class="k">2. choice</p><p>选出正确的句子</p><ol><li class="">Let's goes for coffee.</li><li class="">Let's to go for coffee.</li><li class="right">Let's go for coffee. <b>answer · 答案</b></li><li class="">Let us goes for coffee.</li></ol><p class="muted">Let's 后面用动词原形 go，不加 -s 也不加 to。</p></div><div class="ex"><p class="k">3. build</p><p>排列单词：我明天下午有空。</p><p>Tiles, in order · 词块（正确顺序）: I'm | free | tomorrow | afternoon</p><p>Answer · 答案: I'mfreetomorrowafternoon</p><p class="muted">时间词 tomorrow afternoon 通常放在句尾。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">Let's</span> <span class="r">/lɛts/</span> <span class="m">我们……吧</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">free</span> <span class="r">/fri/</span> <span class="m">有空的</span> <span class="pos">adj</span></li><li><span class="w" lang="en-US">afternoon</span> <span class="r">/ˌæftərˈnun/</span> <span class="m">下午</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">go for coffee</span> <span class="r">/ɡoʊ fɔr ˈkɔfi/</span> <span class="m">去喝咖啡</span> <span class="pos">verb</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l9" data-key="e05:card">
+  <header><span class="num">9 / 40</span> <span class="muted">Quick card · 小卡片 · level · 水平 a2</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Cooking video · youtube.com):</span><br>Now stir it slowly until it starts to bubble.</p>
+  <h2><span class="w" lang="en-US">until it starts to bubble</span> <span class="r">/ənˈtɪl ɪt stɑrts tu ˈbʌbl/</span> <span class="m">直到它开始冒泡</span> <span class="pos">small</span></h2>
+  <p class="sent"><span lang="en-US">Now stir it slowly until it starts to bubble.</span><br><span class="r">/naʊ stɜr ɪt ˈsloʊli ənˈtɪl ɪt stɑrts tu ˈbʌbl/</span><br>现在慢慢搅拌,直到它开始冒泡。</p>
+  
+  <p class="h">Note · 说明</p><p>until 后接时间从句,即使指将来也用一般现在时;主语 it 是单数,所以 starts 要加 -s。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. choice</p><p>选出正确的句子:“搅拌直到汤开始冒泡。”</p><ol><li class="">Stir until the soup start to bubble.</li><li class="">Stir until the soup will start to bubble.</li><li class="right">Stir until the soup starts to bubble. <b>answer · 答案</b></li></ol><p class="muted">the soup 是单数,用 starts;until 后不用 will。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">stir</span> <span class="r">/stɜr/</span> <span class="m">搅拌</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">bubble</span> <span class="r">/ˈbʌbl/</span> <span class="m">冒泡</span> <span class="pos">verb</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l10" data-key="e05:mini">
+  <header><span class="num">10 / 40</span> <span class="muted">Mini lesson · 小课 · level · 水平 a2</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Cooking video · youtube.com):</span><br>Now stir it slowly until it starts to bubble.</p>
+  <h2><span class="w" lang="en-US">until it starts to bubble</span> <span class="r">/ənˈtɪl ɪt stɑrts tə ˈbʌbəl/</span> <span class="m">直到它开始冒泡</span> <span class="pos">small</span></h2>
+  <p class="sent"><span lang="en-US">Now stir it slowly until it starts to bubble.</span><br><span class="r">/naʊ stɜr ɪt ˈsloʊli ənˈtɪl ɪt stɑrts tə ˈbʌbəl/</span><br>现在慢慢搅拌，直到它开始冒泡。</p>
+  <p class="h">Parts · 拆分</p><ul><li><span class="w" lang="en-US">now</span> <span class="r">/naʊ/</span> <span class="m">现在</span> <span class="pos">adv</span></li><li><span class="w" lang="en-US">stir</span> <span class="r">/stɜr/</span> <span class="m">搅拌</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">it</span> <span class="r">/ɪt/</span> <span class="m">它</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">slowly</span> <span class="r">/ˈsloʊli/</span> <span class="m">慢慢地</span> <span class="pos">adv</span></li><li><span class="w" lang="en-US">until</span> <span class="r">/ənˈtɪl/</span> <span class="m">直到</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">starts</span> <span class="r">/stɑrts/</span> <span class="m">开始（第三人称单数）</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">to bubble</span> <span class="r">/tə ˈbʌbəl/</span> <span class="m">冒泡</span> <span class="pos">verb</span></li></ul>
+  <p class="h">Note · 说明</p><p>until 表示“直到……为止”。虽然说的是将来的事，until 后面要用一般现在时，不用 will：说 until it starts，不说 until it will start。主语 it 是第三人称单数，所以 start 要加 -s。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. listen</p><p>听一听，选出正确的意思。</p><p>Says · 朗读: <span lang="en-US">Stir it slowly until it starts to bubble.</span></p><ol><li class="">快速搅拌，然后让它冒泡。</li><li class="right">慢慢搅拌，直到它开始冒泡。 <b>answer · 答案</b></li><li class="">慢慢搅拌，因为它在冒泡。</li></ol><p class="muted">until 意思是“直到”，slowly 是“慢慢地”。</p></div><div class="ex"><p class="k">2. choice</p><p>选出正确的句子：Stir it until it ___ to bubble.</p><ol><li class="">will start</li><li class="right">starts <b>answer · 答案</b></li><li class="">start</li></ol><p class="muted">until 后面用一般现在时表示将来，it 是单数，所以用 starts。</p></div><div class="ex"><p class="k">3. build</p><p>把单词排成句子：“慢慢搅拌，直到它冒泡。”</p><p>Tiles, in order · 词块（正确顺序）: Stir | it | slowly | until | it | bubbles</p><p>Answer · 答案: Stiritslowlyuntilitbubbles</p><p class="muted">until 后用一般现在时，it 后面的动词加 -s：bubbles。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">stir</span> <span class="r">/stɜr/</span> <span class="m">搅拌</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">until</span> <span class="r">/ənˈtɪl/</span> <span class="m">直到</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">bubble</span> <span class="r">/ˈbʌbəl/</span> <span class="m">冒泡；泡泡</span> <span class="pos">verb</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l11" data-key="e06:card">
+  <header><span class="num">11 / 40</span> <span class="muted">Quick card · 小卡片 · level · 水平 a2</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Unit 4 · learn.example.com):</span><br>I've lived here for three years, but I still get lost downtown.</p>
+  <h2><span class="w" lang="en-US">I've lived here for three years</span> <span class="r">/aɪv lɪvd hɪr fɔr θri jɪrz/</span> <span class="m">我在这里住了三年了</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">I've lived here for three years, but I still get lost downtown.</span><br><span class="r">/aɪv lɪvd hɪr fɔr θri jɪrz, bʌt aɪ stɪl ɡɛt lɔst ˈdaʊnˌtaʊn/</span><br>我在这里住了三年了,但在市中心还是会迷路。</p>
+  
+  <p class="h">Note · 说明</p><p>现在完成时 have + 过去分词,加 for + 时间段,表示从过去持续到现在。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. build</p><p>排列单词,组成“我在这里住了三年了。”</p><p>Tiles, in order · 词块（正确顺序）: I've | lived | here | for | three | years</p><p>Answer · 答案: I'velivedhereforthreeyears</p><p class="muted">持续到现在的状态用 have + lived,时间段前用 for,three 后 year 要加 -s。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">get lost</span> <span class="r">/ɡɛt lɔst/</span> <span class="m">迷路</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">downtown</span> <span class="r">/ˈdaʊnˌtaʊn/</span> <span class="m">市中心</span> <span class="pos">noun</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l12" data-key="e06:mini">
+  <header><span class="num">12 / 40</span> <span class="muted">Mini lesson · 小课 · level · 水平 a2</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Unit 4 · learn.example.com):</span><br>I've lived here for three years, but I still get lost downtown.</p>
+  <h2><span class="w" lang="en-US">I've lived here for three years</span> <span class="r">/aɪv lɪvd hɪr fɔr θri jɪrz/</span> <span class="m">我在这里住了三年了（现在还住）</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">I've lived here for three years, but I still get lost downtown.</span><br><span class="r">/aɪv lɪvd hɪr fɔr θri jɪrz, bʌt aɪ stɪl ɡɛt lɔst ˌdaʊnˈtaʊn/</span><br>我在这里住了三年了，可在市中心还是会迷路。</p>
+  <p class="h">Parts · 拆分</p><ul><li><span class="w" lang="en-US">I've</span> <span class="r">/aɪv/</span> <span class="m">我已经（I have 的缩写）</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">lived</span> <span class="r">/lɪvd/</span> <span class="m">住（过去分词）</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">here</span> <span class="r">/hɪr/</span> <span class="m">这里</span> <span class="pos">adv</span></li><li><span class="w" lang="en-US">for three years</span> <span class="r">/fɔr θri jɪrz/</span> <span class="m">三年之久</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">but</span> <span class="r">/bʌt/</span> <span class="m">但是</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">still</span> <span class="r">/stɪl/</span> <span class="m">仍然</span> <span class="pos">adv</span></li><li><span class="w" lang="en-US">get lost</span> <span class="r">/ɡɛt lɔst/</span> <span class="m">迷路</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">downtown</span> <span class="r">/ˌdaʊnˈtaʊn/</span> <span class="m">在市中心</span> <span class="pos">adv</span></li></ul>
+  <p class="h">Note · 说明</p><p>&quot;have/has + 过去分词 + for + 一段时间&quot;表示从过去开始、一直持续到现在的动作，中文常说&quot;……了……了&quot;。注意 years 要加 -s，而且不能说 &quot;I live here for three years&quot;。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. listen</p><p>听句子，选出意思。</p><p>Says · 朗读: <span lang="en-US">I've lived here for three years.</span></p><ol><li class="">我三年前住在这里。</li><li class="right">我在这里住了三年了。 <b>answer · 答案</b></li><li class="">我要在这里住三年。</li></ol><p class="muted">I've lived ... for 表示一直住到现在。</p></div><div class="ex"><p class="k">2. choice</p><p>选出正确的句子：她在北京住了两年了。</p><ol><li class="">She lives in Beijing for two years.</li><li class="right">She has lived in Beijing for two years. <b>answer · 答案</b></li><li class="">She lived in Beijing for two year.</li></ol><p class="muted">主语 she 用 has，years 是复数要加 -s。</p></div><div class="ex"><p class="k">3. build</p><p>排列单词：我在这里住了一年了。</p><p>Tiles, in order · 词块（正确顺序）: I've | lived | here | for | a year</p><p>Answer · 答案: I'velivedherefora year</p><p class="muted">一年用 for a year，单数前要加 a。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">get lost</span> <span class="r">/ɡɛt lɔst/</span> <span class="m">迷路</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">still</span> <span class="r">/stɪl/</span> <span class="m">仍然，还</span> <span class="pos">adv</span></li><li><span class="w" lang="en-US">downtown</span> <span class="r">/ˌdaʊnˈtaʊn/</span> <span class="m">在市中心</span> <span class="pos">adv</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l13" data-key="e07:card">
+  <header><span class="num">13 / 40</span> <span class="muted">Quick card · 小卡片 · level · 水平 a2</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Hotel review · maps.example.com):</span><br>The room was tiny, but the staff were really helpful.</p>
+  <h2><span class="w" lang="en-US">the staff were really helpful</span> <span class="r">/ðə stæf wər ˈrili ˈhɛlpfəl/</span> <span class="m">员工真的很乐于助人</span> <span class="pos">noun</span></h2>
+  <p class="sent"><span lang="en-US">The room was tiny, but the staff were really helpful.</span><br><span class="r">/ðə rum wʌz ˈtaɪni, bʌt ðə stæf wər ˈrili ˈhɛlpfəl/</span><br>房间很小,但工作人员真的很热心。</p>
+  
+  <p class="h">Note · 说明</p><p>staff 指全体员工,常作复数,用 were;不说 staffs。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. choice</p><p>选出正确的句子:</p><ol><li class="">The staff was really helpful.</li><li class="">The staffs were really helpful.</li><li class="right">The staff were really helpful. <b>answer · 答案</b></li></ol><p class="muted">staff 是集体名词,常作复数用 were,且没有 staffs 的形式。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">staff</span> <span class="r">/stæf/</span> <span class="m">全体员工</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">helpful</span> <span class="r">/ˈhɛlpfəl/</span> <span class="m">乐于助人的</span> <span class="pos">adj</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l14" data-key="e07:mini">
+  <header><span class="num">14 / 40</span> <span class="muted">Mini lesson · 小课 · level · 水平 a2</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Hotel review · maps.example.com):</span><br>The room was tiny, but the staff were really helpful.</p>
+  <h2><span class="w" lang="en-US">the staff were helpful</span> <span class="r">/ðə stæf wɜr ˈhɛlpfəl/</span> <span class="m">员工们很热心/乐于助人</span> <span class="pos">noun</span></h2>
+  <p class="sent"><span lang="en-US">The room was tiny, but the staff were really helpful.</span><br><span class="r">/ðə rum wəz ˈtaɪni, bət ðə stæf wɜr ˈrɪli ˈhɛlpfəl/</span><br>房间很小，但员工们真的很热心。</p>
+  <p class="h">Parts · 拆分</p><ul><li><span class="w" lang="en-US">the room</span> <span class="r">/ðə rum/</span> <span class="m">这个房间</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">was</span> <span class="r">/wəz/</span> <span class="m">是（过去时）</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">tiny</span> <span class="r">/ˈtaɪni/</span> <span class="m">极小的</span> <span class="pos">adj</span></li><li><span class="w" lang="en-US">but</span> <span class="r">/bət/</span> <span class="m">但是</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">the staff</span> <span class="r">/ðə stæf/</span> <span class="m">（全体）员工</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">were</span> <span class="r">/wɜr/</span> <span class="m">是（过去时，复数）</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">really</span> <span class="r">/ˈrɪli/</span> <span class="m">真的</span> <span class="pos">adv</span></li><li><span class="w" lang="en-US">helpful</span> <span class="r">/ˈhɛlpfəl/</span> <span class="m">乐于助人的</span> <span class="pos">adj</span></li></ul>
+  <p class="h">Note · 说明</p><p>staff 指“全体员工”，是集合名词，本身不加 -s。美式英语常用 was（the staff was），英式常用 were，两种都对。注意要说 the staff，表示“这家酒店的员工”；一个员工要说 a staff member。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. listen</p><p>听一听，选出意思。</p><p>Says · 朗读: <span lang="en-US">The staff were really helpful.</span></p><ol><li class="">房间真的很小。</li><li class="">房间真的很干净。</li><li class="">员工们不太友好。</li><li class="right">员工们真的很热心。 <b>answer · 答案</b></li></ol><p class="muted">staff = 员工，helpful = 乐于助人的。</p></div><div class="ex"><p class="k">2. choice</p><p>“一位员工帮了我”应该怎么说？</p><ol><li class="">The staffs helped me.</li><li class="right">A staff member helped me. <b>answer · 答案</b></li><li class="">A staffs helped me.</li><li class="">Staffs helped me.</li></ol><p class="muted">staff 不加 -s；说一个人要用 a staff member。</p></div><div class="ex"><p class="k">3. build</p><p>排列单词：房间很小，但员工很热心。</p><p>Tiles, in order · 词块（正确顺序）: The room was tiny, | but | the staff | were | helpful.</p><p>Answer · 答案: The room was tiny,butthe staffwerehelpful.</p><p class="muted">过去时：room 用 was，staff 这里用 were。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">staff</span> <span class="r">/stæf/</span> <span class="m">（全体）员工</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">helpful</span> <span class="r">/ˈhɛlpfəl/</span> <span class="m">乐于助人的；有帮助的</span> <span class="pos">adj</span></li><li><span class="w" lang="en-US">tiny</span> <span class="r">/ˈtaɪni/</span> <span class="m">极小的</span> <span class="pos">adj</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l15" data-key="e08:card">
+  <header><span class="num">15 / 40</span> <span class="muted">Quick card · 小卡片 · level · 水平 a2</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Homework instructions · classroom.example.com):</span><br>Hand in your essay by Friday and double-check your spelling.</p>
+  <h2><span class="w" lang="en-US">double-check</span> <span class="r">/ˌdʌbl ˈtʃɛk/</span> <span class="m">再检查一遍;仔细核对</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">Hand in your essay by Friday and double-check your spelling.</span><br><span class="r">/hænd ɪn jʊr ˈɛseɪ baɪ ˈfraɪdeɪ ænd ˌdʌbl ˈtʃɛk jʊr ˈspɛlɪŋ/</span><br>周五之前交上你的作文,并再检查一遍拼写。</p>
+  
+  <p class="h">Note · 说明</p><p>double-check 后直接接宾语,不加介词:double-check your work。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. choice</p><p>哪个句子正确?</p><ol><li class="right">Please double-check your essay. <b>answer · 答案</b></li><li class="">Please double-checking your essay.</li><li class="">Please double-check on your essay for.</li></ol><p class="muted">double-check 是及物动词,直接接宾语,祈使句用动词原形。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">hand in</span> <span class="r">/hænd ɪn/</span> <span class="m">上交,提交</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">spelling</span> <span class="r">/ˈspɛlɪŋ/</span> <span class="m">拼写</span> <span class="pos">noun</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l16" data-key="e08:mini">
+  <header><span class="num">16 / 40</span> <span class="muted">Mini lesson · 小课 · level · 水平 a2</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Homework instructions · classroom.example.com):</span><br>Hand in your essay by Friday and double-check your spelling.</p>
+  <h2><span class="w" lang="en-US">hand in</span> <span class="r">/hænd ɪn/</span> <span class="m">上交，提交（作业等）</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">Hand in your essay by Friday and double-check your spelling.</span><br><span class="r">/hænd ɪn jʊr ˈɛseɪ baɪ ˈfraɪdeɪ ænd ˌdʌbəl ˈtʃɛk jʊr ˈspɛlɪŋ/</span><br>请在周五之前交上你的文章，并仔细检查拼写。</p>
+  <p class="h">Parts · 拆分</p><ul><li><span class="w" lang="en-US">hand in</span> <span class="r">/hænd ɪn/</span> <span class="m">上交</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">your</span> <span class="r">/jʊr/</span> <span class="m">你的</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">essay</span> <span class="r">/ˈɛseɪ/</span> <span class="m">文章，作文</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">by</span> <span class="r">/baɪ/</span> <span class="m">在……之前（截止）</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">Friday</span> <span class="r">/ˈfraɪdeɪ/</span> <span class="m">星期五</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">and</span> <span class="r">/ænd/</span> <span class="m">并且</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">double-check</span> <span class="r">/ˌdʌbəl ˈtʃɛk/</span> <span class="m">仔细检查，复查</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">spelling</span> <span class="r">/ˈspɛlɪŋ/</span> <span class="m">拼写</span> <span class="pos">noun</span></li></ul>
+  <p class="h">Note · 说明</p><p>&quot;hand in&quot; 是一个短语动词，意思是&quot;上交&quot;，要当成一个整体来记，不是&quot;手在里面&quot;。注意 &quot;by Friday&quot; 表示&quot;最晚在周五之前&quot;（截止时间），而 &quot;on Friday&quot; 是&quot;在周五那天&quot;。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. listen</p><p>听一听，选出意思。</p><p>Says · 朗读: <span lang="en-US">Hand in your essay by Friday.</span></p><ol><li class="">周五读文章</li><li class="">周五之后交文章</li><li class="right">在周五之前交文章 <b>answer · 答案</b></li><li class="">在周五写文章</li></ol><p class="muted">hand in = 上交，by Friday = 周五之前。</p></div><div class="ex"><p class="k">2. choice</p><p>&quot;Hand in your essay ___ Friday.&quot;（最晚周五交）应填哪个词？</p><ol><li class="">in</li><li class="">at</li><li class="">of</li><li class="right">by <b>answer · 答案</b></li></ol><p class="muted">表示截止时间&quot;在……之前&quot;用 by。</p></div><div class="ex"><p class="k">3. build</p><p>把单词排成句子：&quot;在周五之前交你的文章。&quot;</p><p>Tiles, in order · 词块（正确顺序）: Hand | in | your | essay | by | Friday</p><p>Answer · 答案: HandinyouressaybyFriday</p><p class="muted">短语动词 hand in 后面接要交的东西，再加 by + 时间。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">hand in</span> <span class="r">/hænd ɪn/</span> <span class="m">上交，提交</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">by</span> <span class="r">/baɪ/</span> <span class="m">在……之前（截止）</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">double-check</span> <span class="r">/ˌdʌbəl ˈtʃɛk/</span> <span class="m">仔细检查，复查</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">spelling</span> <span class="r">/ˈspɛlɪŋ/</span> <span class="m">拼写</span> <span class="pos">noun</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l17" data-key="e09:card">
+  <header><span class="num">17 / 40</span> <span class="muted">Quick card · 小卡片 · level · 水平 b1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Local news · news.example.com):</span><br>The city council has postponed the vote until next month.</p>
+  <h2><span class="w" lang="en-US">postpone ... until</span> <span class="r">/poʊstˈpoʊn ənˈtɪl/</span> <span class="m">推迟到……</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">The city council has postponed the vote until next month.</span><br><span class="r">/ðə ˈsɪti ˈkaʊnsəl həz poʊstˈpoʊnd ðə voʊt ənˈtɪl nɛkst mʌnθ/</span><br>市议会已将投票推迟到下个月。</p>
+  
+  <p class="h">Note · 说明</p><p>postpone 后接 until 表示推迟到何时;next month 前不加 in。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. choice</p><p>选出正确的句子:会议被推迟到星期五。</p><ol><li class="">The meeting was postponed to until Friday.</li><li class="right">The meeting was postponed until Friday. <b>answer · 答案</b></li><li class="">The meeting postponed until Friday.</li></ol><p class="muted">被动用 was postponed,后面直接接 until Friday。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">postpone</span> <span class="r">/poʊstˈpoʊn/</span> <span class="m">推迟</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">council</span> <span class="r">/ˈkaʊnsəl/</span> <span class="m">议会,委员会</span> <span class="pos">noun</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l18" data-key="e09:mini">
+  <header><span class="num">18 / 40</span> <span class="muted">Mini lesson · 小课 · level · 水平 b1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Local news · news.example.com):</span><br>The city council has postponed the vote until next month.</p>
+  <h2><span class="w" lang="en-US">postpone ... until</span> <span class="r">/poʊstˈpoʊn ... ənˈtɪl/</span> <span class="m">把……推迟到……</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">The city council has postponed the vote until next month.</span><br><span class="r">/ðə ˈsɪti ˈkaʊnsəl hæz poʊstˈpoʊnd ðə voʊt ənˈtɪl nɛkst mʌnθ/</span><br>市议会已将投票推迟到下个月。</p>
+  <p class="h">Parts · 拆分</p><ul><li><span class="w" lang="en-US">the city council</span> <span class="r">/ðə ˈsɪti ˈkaʊnsəl/</span> <span class="m">市议会</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">has postponed</span> <span class="r">/hæz poʊstˈpoʊnd/</span> <span class="m">已经推迟了（现在完成时）</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">the vote</span> <span class="r">/ðə voʊt/</span> <span class="m">这次投票</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">until</span> <span class="r">/ənˈtɪl/</span> <span class="m">直到</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">next month</span> <span class="r">/nɛkst mʌnθ/</span> <span class="m">下个月</span> <span class="pos">noun</span></li></ul>
+  <p class="h">Note · 说明</p><p>postpone 意为“推迟、延期”，常用结构是 postpone + 事情 + until + 时间（推迟到某时）。注意 next month 前不加 the 或 in；has postponed 是现在完成时，表示推迟这件事已经发生，而且现在还有影响。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. listen</p><p>听句子，选出正确的意思。</p><p>Says · 朗读: <span lang="en-US">The city council has postponed the vote until next month.</span></p><ol><li class="">市议会取消了投票。</li><li class="right">市议会把投票推迟到下个月。 <b>answer · 答案</b></li><li class="">市议会下个月提前投票。</li><li class="">市议会昨天投了票。</li></ol><p class="muted">postponed until next month 就是“推迟到下个月”，不是取消。</p></div><div class="ex"><p class="k">2. choice</p><p>选出正确的句子：</p><ol><li class="">They postponed the vote to in next month.</li><li class="">They postponed the vote until the next month.</li><li class="">They postponed the vote in next month.</li><li class="right">They postponed the vote until next month. <b>answer · 答案</b></li></ol><p class="muted">表示推迟到某个时间用 until，而且 next month 前面不加 the 或 in。</p></div><div class="ex"><p class="k">3. build</p><p>排列单词：“市议会已经推迟了投票。”</p><p>Tiles, in order · 词块（正确顺序）: The | city council | has | postponed | the vote</p><p>Answer · 答案: Thecity councilhaspostponedthe vote</p><p class="muted">现在完成时：has + 过去分词 postponed。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">postpone</span> <span class="r">/poʊstˈpoʊn/</span> <span class="m">推迟，延期</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">council</span> <span class="r">/ˈkaʊnsəl/</span> <span class="m">议会，委员会</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">until</span> <span class="r">/ənˈtɪl/</span> <span class="m">直到</span> <span class="pos">small</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l19" data-key="e10:card">
+  <header><span class="num">19 / 40</span> <span class="muted">Quick card · 小卡片 · level · 水平 b1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Team chat · slack.com):</span><br>Can you loop me in on the email thread with the client?</p>
+  <h2><span class="w" lang="en-US">loop me in</span> <span class="r">/luːp mi ɪn/</span> <span class="m">把我加进来(让我参与/知情)</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">Can you loop me in on the email thread with the client?</span><br><span class="r">/kæn ju luːp mi ɪn ɑn ði ˈimeɪl θrɛd wɪð ðə ˈklaɪənt/</span><br>你能把我加进和客户的那个邮件往来里吗?</p>
+  
+  <p class="h">Note · 说明</p><p>loop someone in on + 事情:让某人知情或加入。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. choice</p><p>“Please loop me in on the project.” 是什么意思?</p><ol><li class="">请不要告诉我这个项目</li><li class="right">请让我了解并参与这个项目 <b>answer · 答案</b></li><li class="">请帮我完成这个项目</li></ol><p class="muted">loop someone in 表示让某人加入并知情。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">loop in</span> <span class="r">/luːp ɪn/</span> <span class="m">让…加入/知情</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">thread</span> <span class="r">/θrɛd/</span> <span class="m">(邮件/消息)串</span> <span class="pos">noun</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l20" data-key="e10:mini">
+  <header><span class="num">20 / 40</span> <span class="muted">Mini lesson · 小课 · level · 水平 b1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Team chat · slack.com):</span><br>Can you loop me in on the email thread with the client?</p>
+  <h2><span class="w" lang="en-US">loop someone in</span> <span class="r">/luːp ˈsʌmwʌn ɪn/</span> <span class="m">让某人参与进来；把某人加进（讨论/邮件）</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">Can you loop me in on the email thread with the client?</span><br><span class="r">/kæn ju luːp mi ɪn ɑn ði ˈimeɪl θrɛd wɪð ðə ˈklaɪənt/</span><br>你能把我加进和客户的那个邮件往来里吗？</p>
+  <p class="h">Parts · 拆分</p><ul><li><span class="w" lang="en-US">Can you</span> <span class="r">/kæn ju/</span> <span class="m">你能……吗</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">loop me in</span> <span class="r">/luːp mi ɪn/</span> <span class="m">把我拉进来</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">on</span> <span class="r">/ɑn/</span> <span class="m">关于；在（某事）上</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">the email thread</span> <span class="r">/ði ˈimeɪl θrɛd/</span> <span class="m">那串邮件往来</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">with the client</span> <span class="r">/wɪð ðə ˈklaɪənt/</span> <span class="m">和客户的</span> <span class="pos">small</span></li></ul>
+  <p class="h">Note · 说明</p><p>loop someone in 是职场常用短语动词，意思是“让某人知情、把某人加进讨论”。人称代词要放在中间：loop me in，不说 loop in me；后面用 on 接具体事情：loop me in on the project。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. listen</p><p>听一听，选出意思。</p><p>Says · 朗读: <span lang="en-US">Please loop her in on the thread.</span></p><ol><li class="">请把邮件转给客户。</li><li class="">请把她从邮件里删掉。</li><li class="">请给她回邮件。</li><li class="right">请把她加进这个邮件往来。 <b>answer · 答案</b></li></ol><p class="muted">loop her in 就是让她参与进来、知情。</p></div><div class="ex"><p class="k">2. choice</p><p>哪一句语序正确？</p><ol><li class="">Can you in loop me?</li><li class="">Can you me loop in?</li><li class="">Can you loop in me?</li><li class="right">Can you loop me in? <b>answer · 答案</b></li></ol><p class="muted">代词 me 要放在 loop 和 in 中间。</p></div><div class="ex"><p class="k">3. build</p><p>排序：“能把我加进和客户的邮件里吗？”</p><p>Tiles, in order · 词块（正确顺序）: Can you | loop me in | on the email | with the client?</p><p>Answer · 答案: Can youloop me inon the emailwith the client?</p><p class="muted">loop me in + on + 具体事情。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">loop someone in</span> <span class="r">/luːp ˈsʌmwʌn ɪn/</span> <span class="m">让某人参与/知情</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">thread</span> <span class="r">/θrɛd/</span> <span class="m">（邮件/聊天的）一串往来消息</span> <span class="pos">noun</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l21" data-key="e11:card">
+  <header><span class="num">21 / 40</span> <span class="muted">Quick card · 小卡片 · level · 水平 b1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Series subtitles · netflix.com):</span><br>I should have told you sooner. I didn't want you to worry.</p>
+  <h2><span class="w" lang="en-US">I should have told you</span> <span class="r">/aɪ ʃʊd həv toʊld ju/</span> <span class="m">我本该早点告诉你</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">I should have told you sooner. I didn't want you to worry.</span><br><span class="r">/aɪ ʃʊd həv toʊld ju ˈsunər. aɪ ˈdɪdnt wɑnt ju tu ˈwɜri/</span><br>我本该早点告诉你的。我不想让你担心。</p>
+  
+  <p class="h">Note · 说明</p><p>should have + 过去分词,表示过去没做却本应做的事,含后悔或责备。told 是 tell 的过去分词。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. choice</p><p>哪句话表示“我本该早点告诉你(但没说)”?</p><ol><li class="">I should have tell you sooner.</li><li class="right">I should have told you sooner. <b>answer · 答案</b></li><li class="">I should tell you sooner.</li><li class="">I should told you sooner.</li></ol><p class="muted">过去本应做却没做,用 should have + 过去分词:should have told。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">should have</span> <span class="r">/ʃʊd həv/</span> <span class="m">本应该(却没有)</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">sooner</span> <span class="r">/ˈsunər/</span> <span class="m">更早</span> <span class="pos">adv</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l22" data-key="e11:mini">
+  <header><span class="num">22 / 40</span> <span class="muted">Mini lesson · 小课 · level · 水平 b1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Series subtitles · netflix.com):</span><br>I should have told you sooner. I didn't want you to worry.</p>
+  <h2><span class="w" lang="en-US">should have told</span> <span class="r">/ʃʊd əv toʊld/</span> <span class="m">本应该告诉（但没告诉）</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">I should have told you sooner. I didn't want you to worry.</span><br><span class="r">/aɪ ʃʊd əv toʊld ju ˈsunər. aɪ ˈdɪdənt wɑnt ju tə ˈwɜri./</span><br>我早该告诉你的。我不想让你担心。</p>
+  <p class="h">Parts · 拆分</p><ul><li><span class="w" lang="en-US">I</span> <span class="r">/aɪ/</span> <span class="m">我</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">should have</span> <span class="r">/ʃʊd əv/</span> <span class="m">本应该（过去没做）</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">told</span> <span class="r">/toʊld/</span> <span class="m">告诉（tell 的过去分词）</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">you</span> <span class="r">/ju/</span> <span class="m">你</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">sooner</span> <span class="r">/ˈsunər/</span> <span class="m">更早</span> <span class="pos">adv</span></li><li><span class="w" lang="en-US">didn't want you to worry</span> <span class="r">/ˈdɪdənt wɑnt ju tə ˈwɜri/</span> <span class="m">不想让你担心</span> <span class="pos">verb</span></li></ul>
+  <p class="h">Note · 说明</p><p>“should have + 过去分词”表示过去本该做却没做，带有后悔或责备的意味。注意 tell 要变成过去分词 told，不能说 should have tell。口语中 should have 常读作 /ˈʃʊdəv/，听起来像 “should've”。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. listen</p><p>听句子，选出意思。</p><p>Says · 朗读: <span lang="en-US">I should have told you sooner.</span></p><ol><li class="">我应该告诉你。</li><li class="">我已经告诉你了。</li><li class="right">我早该告诉你的。 <b>answer · 答案</b></li><li class="">我不想告诉你。</li></ol><p class="muted">should have told 表示过去本该告诉却没告诉。</p></div><div class="ex"><p class="k">2. choice</p><p>“我早该给你打电话的。”哪一句正确？</p><ol><li class="">I should has called you.</li><li class="">I should called you.</li><li class="">I should have call you.</li><li class="right">I should have called you. <b>answer · 答案</b></li></ol><p class="muted">should have 后接过去分词 called，have 不变形。</p></div><div class="ex"><p class="k">3. build</p><p>排列句子：我不想让你担心。</p><p>Tiles, in order · 词块（正确顺序）: I | didn't | want | you | to | worry</p><p>Answer · 答案: Ididn'twantyoutoworry</p><p class="muted">want + 人 + to + 动词 表示“想让某人做某事”。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">should have told</span> <span class="r">/ʃʊd əv toʊld/</span> <span class="m">本应该告诉</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">sooner</span> <span class="r">/ˈsunər/</span> <span class="m">更早</span> <span class="pos">adv</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l23" data-key="e12:card">
+  <header><span class="num">23 / 40</span> <span class="muted">Quick card · 小卡片 · level · 水平 b1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Meeting notes · docs.example.com):</span><br>这个问题我们下周再讨论。</p>
+  <h2><span class="w" lang="en-US">discuss this next week</span> <span class="r">/dɪˈskʌs ðɪs nɛkst wik/</span> <span class="m">下周讨论这个</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">We'll discuss this problem next week.</span><br><span class="r">/wil dɪˈskʌs ðɪs ˈprɑbləm nɛkst wik/</span><br>这个问题我们下周再讨论。</p>
+  
+  <p class="h">Note · 说明</p><p>discuss 是及物动词,后面直接接宾语,不要加 about。&quot;next week&quot; 前不加 in。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. choice</p><p>选出正确的句子:</p><ol><li class="">We'll discuss about this problem.</li><li class="">We'll discuss on this problem.</li><li class="right">We'll discuss this problem. <b>answer · 答案</b></li></ol><p class="muted">discuss 后直接跟宾语,不需要介词。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">discuss</span> <span class="r">/dɪˈskʌs/</span> <span class="m">讨论</span> <span class="pos">verb</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l24" data-key="e12:mini">
+  <header><span class="num">24 / 40</span> <span class="muted">Mini lesson · 小课 · level · 水平 b1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Meeting notes · docs.example.com):</span><br>这个问题我们下周再讨论。</p>
+  <h2><span class="w" lang="en-US">discuss</span> <span class="r">/dɪˈskʌs/</span> <span class="m">讨论</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">Let's discuss this problem again next week.</span><br><span class="r">/lɛts dɪˈskʌs ðɪs ˈprɑbləm əˈɡɛn nɛkst wik/</span><br>这个问题我们下周再讨论。</p>
+  <p class="h">Parts · 拆分</p><ul><li><span class="w" lang="en-US">Let's</span> <span class="r">/lɛts/</span> <span class="m">我们……吧</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">discuss</span> <span class="r">/dɪˈskʌs/</span> <span class="m">讨论</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">this</span> <span class="r">/ðɪs/</span> <span class="m">这个</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">problem</span> <span class="r">/ˈprɑbləm/</span> <span class="m">问题</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">again</span> <span class="r">/əˈɡɛn/</span> <span class="m">再，又</span> <span class="pos">adv</span></li><li><span class="w" lang="en-US">next week</span> <span class="r">/nɛkst wik/</span> <span class="m">下周</span> <span class="pos">noun</span></li></ul>
+  <p class="h">Note · 说明</p><p>discuss 是及物动词，后面直接跟宾语：discuss this problem，不要说 discuss about this problem（常见错误）。如果用名词，才加 about：have a discussion about this problem。另外英语语序是&quot;讨论+问题+时间&quot;，时间 next week 通常放在句末。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. listen</p><p>听句子，选出意思。</p><p>Says · 朗读: <span lang="en-US">Let's discuss this problem again next week.</span></p><ol><li class="">这个问题我们今天讨论。</li><li class="right">我们下周再讨论这个问题吧。 <b>answer · 答案</b></li><li class="">下周没有问题。</li><li class="">我们讨论了下周的计划。</li></ol><p class="muted">discuss this problem = 讨论这个问题，next week = 下周。</p></div><div class="ex"><p class="k">2. choice</p><p>哪一句是正确的？</p><ol><li class="">We will discussion the problem.</li><li class="right">We will discuss the problem. <b>answer · 答案</b></li><li class="">We will discuss about the problem.</li><li class="">We will discuss to the problem.</li></ol><p class="muted">discuss 后面直接接宾语，不加 about 或 to。</p></div><div class="ex"><p class="k">3. build</p><p>把单词排成句子：“我们下周讨论这个问题吧。”</p><p>Tiles, in order · 词块（正确顺序）: Let's | discuss | this | problem | next week</p><p>Answer · 答案: Let'sdiscussthisproblemnext week</p><p class="muted">语序：Let's + discuss + 宾语 + 时间。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">discuss</span> <span class="r">/dɪˈskʌs/</span> <span class="m">讨论</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">again</span> <span class="r">/əˈɡɛn/</span> <span class="m">再，又</span> <span class="pos">adv</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l25" data-key="e13:card">
+  <header><span class="num">25 / 40</span> <span class="muted">Quick card · 小卡片 · level · 水平 b2</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Business section · news.example.com):</span><br>Rents in major cities rose sharply again last year, outpacing wages.</p>
+  <h2><span class="w" lang="en-US">outpace</span> <span class="r">/aʊtˈpeɪs/</span> <span class="m">增长得比……更快;超过</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">Rents in major cities rose sharply again last year, outpacing wages.</span><br><span class="r">/rɛnts ɪn ˈmeɪdʒɚ ˈsɪtiz roʊz ˈʃɑrpli əˈɡɛn læst jɪr, aʊtˈpeɪsɪŋ ˈweɪdʒɪz/</span><br>去年大城市的租金再次大幅上涨,涨幅超过了工资。</p>
+  
+  <p class="h">Note · 说明</p><p>outpace 是及物动词,后直接接宾语,不加 than。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. choice</p><p>“Prices outpaced wages.” 是什么意思?</p><ol><li class="">工资涨得比物价快</li><li class="">物价低于工资水平</li><li class="right">物价涨得比工资快 <b>answer · 答案</b></li><li class="">物价和工资都下降了</li></ol><p class="muted">outpace 表示增长速度超过另一方,主语是增长更快的一方。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">outpace</span> <span class="r">/aʊtˈpeɪs/</span> <span class="m">增长得比……更快</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">sharply</span> <span class="r">/ˈʃɑrpli/</span> <span class="m">急剧地</span> <span class="pos">adv</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l26" data-key="e13:mini">
+  <header><span class="num">26 / 40</span> <span class="muted">Mini lesson · 小课 · level · 水平 b2</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Business section · news.example.com):</span><br>Rents in major cities rose sharply again last year, outpacing wages.</p>
+  <h2><span class="w" lang="en-US">outpace</span> <span class="r">/ˌaʊtˈpeɪs/</span> <span class="m">超过（增长速度）；比……快</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">Rents in major cities rose sharply again last year, outpacing wages.</span><br><span class="r">/rɛnts ɪn ˈmeɪdʒər ˈsɪtiz roʊz ˈʃɑrpli əˈɡɛn læst jɪr ˌaʊtˈpeɪsɪŋ ˈweɪdʒɪz/</span><br>去年大城市的房租再次大幅上涨，涨幅超过了工资。</p>
+  <p class="h">Parts · 拆分</p><ul><li><span class="w" lang="en-US">rents</span> <span class="r">/rɛnts/</span> <span class="m">房租（复数）</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">major cities</span> <span class="r">/ˈmeɪdʒər ˈsɪtiz/</span> <span class="m">大城市</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">rose</span> <span class="r">/roʊz/</span> <span class="m">上涨了（rise 的过去式）</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">sharply</span> <span class="r">/ˈʃɑrpli/</span> <span class="m">急剧地，大幅地</span> <span class="pos">adv</span></li><li><span class="w" lang="en-US">again</span> <span class="r">/əˈɡɛn/</span> <span class="m">再次</span> <span class="pos">adv</span></li><li><span class="w" lang="en-US">last year</span> <span class="r">/læst jɪr/</span> <span class="m">去年</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">outpacing</span> <span class="r">/ˌaʊtˈpeɪsɪŋ/</span> <span class="m">超过（……的增速）</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">wages</span> <span class="r">/ˈweɪdʒɪz/</span> <span class="m">工资</span> <span class="pos">noun</span></li></ul>
+  <p class="h">Note · 说明</p><p>outpace = out（超出）+ pace（速度），意思是&quot;增长或发展得比……快&quot;，常用于经济新闻：A outpaces B（A 的增速超过 B）。句中 outpacing 是分词短语，表示前面&quot;房租上涨&quot;带来的结果，相当于&quot;……，从而超过了工资&quot;。注意 rise 是不规则动词：rise – rose – risen。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. listen</p><p>听句子，选出正确的意思。</p><p>Says · 朗读: <span lang="en-US">Prices are outpacing wages.</span></p><ol><li class="">物价和工资都在下降。</li><li class="">工资涨得比物价快。</li><li class="">工资没有变化。</li><li class="right">物价涨得比工资快。 <b>answer · 答案</b></li></ol><p class="muted">A outpaces B 表示 A 增长得比 B 快，这里 A 是 prices（物价）。</p></div><div class="ex"><p class="k">2. choice</p><p>选出正确的句子：去年房租大幅上涨。</p><ol><li class="right">Rents rose sharply last year. <b>answer · 答案</b></li><li class="">Rents rised sharply last year.</li><li class="">Rents rise sharply last year.</li><li class="">Rents risen sharply last year.</li></ol><p class="muted">有 last year 要用过去式，rise 的过去式是不规则的 rose。</p></div><div class="ex"><p class="k">3. build</p><p>排列单词：房租的涨幅超过了工资。</p><p>Tiles, in order · 词块（正确顺序）: Rents | outpaced | wages | last | year</p><p>Answer · 答案: Rentsoutpacedwageslastyear</p><p class="muted">英语语序是 A + outpaced + B，主语在前，被超过的对象在后，不用加介词。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">outpace</span> <span class="r">/ˌaʊtˈpeɪs/</span> <span class="m">超过（增速）</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">sharply</span> <span class="r">/ˈʃɑrpli/</span> <span class="m">急剧地，大幅地</span> <span class="pos">adv</span></li><li><span class="w" lang="en-US">wage</span> <span class="r">/weɪdʒ/</span> <span class="m">工资</span> <span class="pos">noun</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l27" data-key="e14:card">
+  <header><span class="num">27 / 40</span> <span class="muted">Quick card · 小卡片 · level · 水平 b2</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Podcast transcript · podcast.example.com):</span><br>It sounds counterintuitive at first, but bear with me.</p>
+  <h2><span class="w" lang="en-US">bear with me</span> <span class="r">/ber wɪð mi/</span> <span class="m">请耐心听我说;请稍等</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">It sounds counterintuitive at first, but bear with me.</span><br><span class="r">/ɪt saʊndz ˌkaʊntərɪnˈtuːɪtɪv æt fɜrst bʌt ber wɪð mi/</span><br>一开始听起来可能有违直觉,但请耐心听我说。</p>
+  
+  <p class="h">Note · 说明</p><p>bear with me 用来请对方暂时耐心等待或听完解释;这里的 bear 是“忍耐”,不是“熊”。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. choice</p><p>演讲者说 “bear with me”,是想让听众做什么?</p><ol><li class="">大声重复</li><li class="">给我一只熊</li><li class="">马上离开</li><li class="right">耐心听完 <b>answer · 答案</b></li></ol><p class="muted">bear with me 意为“请耐心一点,听我说完”。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">counterintuitive</span> <span class="r">/ˌkaʊntərɪnˈtuːɪtɪv/</span> <span class="m">违反直觉的</span> <span class="pos">adj</span></li><li><span class="w" lang="en-US">bear with</span> <span class="r">/ber wɪð/</span> <span class="m">对…保持耐心</span> <span class="pos">verb</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l28" data-key="e14:mini">
+  <header><span class="num">28 / 40</span> <span class="muted">Mini lesson · 小课 · level · 水平 b2</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Podcast transcript · podcast.example.com):</span><br>It sounds counterintuitive at first, but bear with me.</p>
+  <h2><span class="w" lang="en-US">bear with me</span> <span class="r">/ˈbɛr wɪð mi/</span> <span class="m">请耐心听我说完；请稍等</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">It sounds counterintuitive at first, but bear with me.</span><br><span class="r">/ɪt saʊndz ˌkaʊntərɪnˈtuːɪtɪv æt fɜrst, bʌt ˈbɛr wɪð mi/</span><br>这乍一听有点违反直觉，但请耐心听我说下去。</p>
+  <p class="h">Parts · 拆分</p><ul><li><span class="w" lang="en-US">It sounds</span> <span class="r">/ɪt saʊndz/</span> <span class="m">听起来</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">counterintuitive</span> <span class="r">/ˌkaʊntərɪnˈtuːɪtɪv/</span> <span class="m">违反直觉的</span> <span class="pos">adj</span></li><li><span class="w" lang="en-US">at first</span> <span class="r">/æt fɜrst/</span> <span class="m">起初，一开始</span> <span class="pos">adv</span></li><li><span class="w" lang="en-US">but</span> <span class="r">/bʌt/</span> <span class="m">但是</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">bear with me</span> <span class="r">/ˈbɛr wɪð mi/</span> <span class="m">请耐心等我/听我说</span> <span class="pos">verb</span></li></ul>
+  <p class="h">Note · 说明</p><p>bear with sb 是固定短语，意思是“对某人耐心一点”，这里的 bear 是“忍受”，与“熊”无关。常用于请对方耐心听完解释或稍等片刻，如 Bear with me for a moment.（请稍等一下）。另外注意 It sounds + 形容词（不是 It sounds like + 形容词），三单要加 -s。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. listen</p><p>听一听，选出意思</p><p>Says · 朗读: <span lang="en-US">Bear with me.</span></p><ol><li class="">跟我来</li><li class="right">请耐心听我说 <b>answer · 答案</b></li><li class="">别管我</li><li class="">和我一起熊</li></ol><p class="muted">Bear with me 意为“请耐心听我说/稍等”，bear 在这里是“忍受”。</p></div><div class="ex"><p class="k">2. choice</p><p>哪个句子最自然？</p><ol><li class="right">It sounds strange at first. <b>answer · 答案</b></li><li class="">It sound strange at first.</li><li class="">It sounds like strange at first.</li><li class="">It is sounding strange in first.</li></ol><p class="muted">主语 it 是第三人称单数，动词用 sounds；后面直接接形容词；“起初”是 at first。</p></div><div class="ex"><p class="k">3. build</p><p>把单词排成句子：“一开始听起来很奇怪，但请耐心听我说。”</p><p>Tiles, in order · 词块（正确顺序）: It sounds strange at first, | but | bear | with | me.</p><p>Answer · 答案: It sounds strange at first,butbearwithme.</p><p class="muted">先说 It sounds + 形容词 + at first，再用 but bear with me 请对方耐心。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">bear with me</span> <span class="r">/ˈbɛr wɪð mi/</span> <span class="m">请耐心听我说；请稍等</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">counterintuitive</span> <span class="r">/ˌkaʊntərɪnˈtuːɪtɪv/</span> <span class="m">违反直觉的</span> <span class="pos">adj</span></li><li><span class="w" lang="en-US">at first</span> <span class="r">/æt fɜrst/</span> <span class="m">起初，一开始</span> <span class="pos">adv</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l29" data-key="e15:card">
+  <header><span class="num">29 / 40</span> <span class="muted">Quick card · 小卡片 · level · 水平 b2</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Post caption · instagram.com):</span><br>Finally caught up on sleep. Honestly, I needed that.</p>
+  <h2><span class="w" lang="en-US">catch up on sleep</span> <span class="r">/kætʃ ʌp ɑn slip/</span> <span class="m">补觉</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">Finally caught up on sleep. Honestly, I needed that.</span><br><span class="r">/ˈfaɪnəli kɔt ʌp ɑn slip. ˈɑnɪstli, aɪ ˈnidɪd ðæt/</span><br>终于补上觉了。说真的,我就需要这个。</p>
+  
+  <p class="h">Note · 说明</p><p>catch up on 后接所补的事物;过去式 caught。sleep 前不加冠词。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. choice</p><p>选出正确的句子:“我周末补觉了。”</p><ol><li class="">I caught up on a sleep this weekend.</li><li class="">I caught up sleep this weekend.</li><li class="">I catch up on sleep this weekend yesterday.</li><li class="right">I caught up on sleep this weekend. <b>answer · 答案</b></li></ol><p class="muted">catch up on sleep 需要介词 on,sleep 不可数,不加 a。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">catch up on</span> <span class="r">/kætʃ ʌp ɑn/</span> <span class="m">补上,赶上(落下的事)</span> <span class="pos">verb</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l30" data-key="e15:mini">
+  <header><span class="num">30 / 40</span> <span class="muted">Mini lesson · 小课 · level · 水平 b2</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Post caption · instagram.com):</span><br>Finally caught up on sleep. Honestly, I needed that.</p>
+  <h2><span class="w" lang="en-US">catch up on</span> <span class="r">/kætʃ ʌp ɑn/</span> <span class="m">补上（落下的事情，如睡眠、工作）</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">Finally caught up on sleep. Honestly, I needed that.</span><br><span class="r">/ˈfaɪnəli kɔt ʌp ɑn slip ˈɑnɪstli aɪ ˈnidɪd ðæt/</span><br>终于把觉补回来了。说实话，我太需要这个了。</p>
+  <p class="h">Parts · 拆分</p><ul><li><span class="w" lang="en-US">Finally</span> <span class="r">/ˈfaɪnəli/</span> <span class="m">终于</span> <span class="pos">adv</span></li><li><span class="w" lang="en-US">caught up on</span> <span class="r">/kɔt ʌp ɑn/</span> <span class="m">补上了（catch 的过去式）</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">sleep</span> <span class="r">/slip/</span> <span class="m">睡眠</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">Honestly</span> <span class="r">/ˈɑnɪstli/</span> <span class="m">说实话</span> <span class="pos">adv</span></li><li><span class="w" lang="en-US">I needed that</span> <span class="r">/aɪ ˈnidɪd ðæt/</span> <span class="m">我正需要这个</span> <span class="pos">verb</span></li></ul>
+  <p class="h">Note · 说明</p><p>“catch up on + 名词”表示把落下的东西补上，如 catch up on sleep（补觉）、catch up on work（补工作）。catch 是不规则动词，过去式是 caught /kɔt/，不是 catched。社交媒体上常省略主语 I，完整句是 “I finally caught up on sleep.”</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. listen</p><p>听一听，选出意思。</p><p>Says · 朗读: <span lang="en-US">I need to catch up on sleep.</span></p><ol><li class="right">我需要补觉。 <b>answer · 答案</b></li><li class="">我睡过头了。</li><li class="">我想早点睡。</li><li class="">我睡不着。</li></ol><p class="muted">catch up on sleep 就是“补觉”。</p></div><div class="ex"><p class="k">2. choice</p><p>选出正确的句子：“我终于把觉补回来了。”</p><ol><li class="">I finally catched up on sleep.</li><li class="">I finally catch on up sleep.</li><li class="">I finally caught up sleep.</li><li class="right">I finally caught up on sleep. <b>answer · 答案</b></li></ol><p class="muted">catch 的过去式是 caught，而且 on 不能省略。</p></div><div class="ex"><p class="k">3. build</p><p>排列单词：“我终于补了觉。”</p><p>Tiles, in order · 词块（正确顺序）: I | finally | caught | up | on | sleep</p><p>Answer · 答案: Ifinallycaughtuponsleep</p><p class="muted">顺序是 主语 + finally + caught up on + sleep。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">catch up on</span> <span class="r">/kætʃ ʌp ɑn/</span> <span class="m">补上（落下的事）</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">honestly</span> <span class="r">/ˈɑnɪstli/</span> <span class="m">说实话</span> <span class="pos">adv</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l31" data-key="e16:card">
+  <header><span class="num">31 / 40</span> <span class="muted">Quick card · 小卡片 · level · 水平 b2</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Forum reply · reddit.com):</span><br>You hit the nail on the head with that one.</p>
+  <h2><span class="w" lang="en-US">hit the nail on the head</span> <span class="r">/hɪt ðə neɪl ɑn ðə hɛd/</span> <span class="m">一针见血;说到点子上</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">You hit the nail on the head with that one.</span><br><span class="r">/ju hɪt ðə neɪl ɑn ðə hɛd wɪð ðæt wʌn/</span><br>你这一点说得太准了。</p>
+  
+  <p class="h">Note · 说明</p><p>习语,固定搭配,冠词和介词不能改;hit 过去式同形。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. choice</p><p>“You hit the nail on the head.” 是什么意思?</p><ol><li class="right">你说得完全正确 <b>answer · 答案</b></li><li class="">你太生气了</li><li class="">你很会修东西</li><li class="">你伤到了头</li></ol><p class="muted">这个习语表示一语中的、说到点子上,并非字面意思。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">hit the nail on the head</span> <span class="r">/hɪt ðə neɪl ɑn ðə hɛd/</span> <span class="m">一针见血</span> <span class="pos">verb</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l32" data-key="e16:mini">
+  <header><span class="num">32 / 40</span> <span class="muted">Mini lesson · 小课 · level · 水平 b2</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Forum reply · reddit.com):</span><br>You hit the nail on the head with that one.</p>
+  <h2><span class="w" lang="en-US">hit the nail on the head</span> <span class="r">/hɪt ðə neɪl ɑn ðə hɛd/</span> <span class="m">一针见血；说到点子上</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">You hit the nail on the head with that one.</span><br><span class="r">/ju hɪt ðə neɪl ɑn ðə hɛd wɪð ðæt wʌn/</span><br>你这句话真是一针见血。</p>
+  <p class="h">Parts · 拆分</p><ul><li><span class="w" lang="en-US">You</span> <span class="r">/ju/</span> <span class="m">你</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">hit</span> <span class="r">/hɪt/</span> <span class="m">击中（此处为过去式，与原形同形）</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">the nail</span> <span class="r">/ðə neɪl/</span> <span class="m">钉子</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">on the head</span> <span class="r">/ɑn ðə hɛd/</span> <span class="m">在（钉子）头上</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">with that one</span> <span class="r">/wɪð ðæt wʌn/</span> <span class="m">凭那一句（那个观点）</span> <span class="pos">small</span></li></ul>
+  <p class="h">Note · 说明</p><p>“hit the nail on the head”是固定习语，意为“说得完全正确、切中要害”，要整体记忆，两个 the 都不能省。这里 hit 是过去式，hit 的原形、过去式、过去分词都是 hit。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. listen</p><p>听一听，这句话是什么意思？</p><p>Says · 朗读: <span lang="en-US">You hit the nail on the head.</span></p><ol><li class="">你头疼了。</li><li class="">你说错了。</li><li class="">你把钉子敲歪了。</li><li class="right">你说到点子上了。 <b>answer · 答案</b></li></ol><p class="muted">这是习语，意为“说得一针见血”，不是字面上的敲钉子。</p></div><div class="ex"><p class="k">2. choice</p><p>哪一句用法正确？</p><ol><li class="">She hits a nail at the head.</li><li class="right">She hit the nail on the head. <b>answer · 答案</b></li><li class="">She hit nail on head.</li><li class="">She hit the nail in the head.</li></ol><p class="muted">固定搭配是 hit the nail on the head，冠词 the 和介词 on 都不能换。</p></div><div class="ex"><p class="k">3. build</p><p>排序：“你说到点子上了。”</p><p>Tiles, in order · 词块（正确顺序）: You | hit | the nail | on | the head</p><p>Answer · 答案: Youhitthe nailonthe head</p><p class="muted">主语 + hit + the nail + on the head。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">hit the nail on the head</span> <span class="r">/hɪt ðə neɪl ɑn ðə hɛd/</span> <span class="m">一针见血；说到点子上</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">nail</span> <span class="r">/neɪl/</span> <span class="m">钉子</span> <span class="pos">noun</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l33" data-key="e17:card">
+  <header><span class="num">33 / 40</span> <span class="muted">Quick card · 小卡片 · level · 水平 c1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Abstract · journal.example.edu):</span><br>This study examines the extent to which social media shapes adolescents' spending habits.</p>
+  <h2><span class="w" lang="en-US">the extent to which</span> <span class="r">/ðə ɪkˈstent tu wɪtʃ/</span> <span class="m">在……的程度上;……到何种程度</span> <span class="pos">noun</span></h2>
+  <p class="sent"><span lang="en-US">This study examines the extent to which social media shapes adolescents' spending habits.</span><br><span class="r">/ðɪs ˈstʌdi ɪɡˈzæmɪnz ði ɪkˈstent tu wɪtʃ ˈsoʊʃl ˈmidiə ʃeɪps ˌædəˈlesnts ˈspendɪŋ ˈhæbɪts/</span><br>本研究探讨社交媒体在多大程度上影响青少年的消费习惯。</p>
+  
+  <p class="h">Note · 说明</p><p>学术常用句型,后接完整从句;extent 前用 the,to 不能换成 in。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. choice</p><p>选出正确的句子:</p><ol><li class="">We examine the extent which sleep affects memory.</li><li class="right">We examine the extent to which sleep affects memory. <b>answer · 答案</b></li><li class="">We examine the extent in which sleep affects memory.</li><li class="">We examine extent to which sleep affects memory.</li></ol><p class="muted">固定结构是 the extent to which,需要冠词 the 和介词 to。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">adolescent</span> <span class="r">/ˌædəˈlesnt/</span> <span class="m">青少年</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">the extent to which</span> <span class="r">/ðə ɪkˈstent tu wɪtʃ/</span> <span class="m">在多大程度上</span> <span class="pos">noun</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l34" data-key="e17:mini">
+  <header><span class="num">34 / 40</span> <span class="muted">Mini lesson · 小课 · level · 水平 c1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Abstract · journal.example.edu):</span><br>This study examines the extent to which social media shapes adolescents' spending habits.</p>
+  <h2><span class="w" lang="en-US">the extent to which</span> <span class="r">/ðə ɪkˈstɛnt tə wɪtʃ/</span> <span class="m">……到什么程度；……的程度</span> <span class="pos">noun</span></h2>
+  <p class="sent"><span lang="en-US">This study examines the extent to which social media shapes adolescents' spending habits.</span><br><span class="r">/ðɪs ˈstʌdi ɪɡˈzæmənz ðə ɪkˈstɛnt tə wɪtʃ ˈsoʊʃəl ˈmidiə ˈʃeɪps ˌædəˈlɛsənts ˈspɛndɪŋ ˈhæbɪts/</span><br>本研究考察社交媒体在多大程度上影响青少年的消费习惯。</p>
+  <p class="h">Parts · 拆分</p><ul><li><span class="w" lang="en-US">examines</span> <span class="r">/ɪɡˈzæmənz/</span> <span class="m">考察，研究</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">the extent</span> <span class="r">/ðə ɪkˈstɛnt/</span> <span class="m">程度</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">to which</span> <span class="r">/tə wɪtʃ/</span> <span class="m">到……（引导从句）</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">shapes</span> <span class="r">/ʃeɪps/</span> <span class="m">塑造，影响</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">adolescents'</span> <span class="r">/ˌædəˈlɛsənts/</span> <span class="m">青少年的</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">spending habits</span> <span class="r">/ˈspɛndɪŋ ˈhæbɪts/</span> <span class="m">消费习惯</span> <span class="pos">noun</span></li></ul>
+  <p class="h">Note · 说明</p><p>&quot;the extent to which + 完整从句&quot;相当于&quot;在多大程度上……&quot;，是学术写作的高频表达。介词 to 来自 &quot;to an extent&quot;，所以必须放在 which 前面，不能说 &quot;the extent which&quot;；冠词 the 也不能省。从句用陈述语序：the extent to which social media shapes...，不能写成 does social media shape。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. listen</p><p>听句子，选出正确的意思。</p><p>Says · 朗读: <span lang="en-US">The study examines the extent to which social media matters.</span></p><ol><li class="">研究考察社交媒体是否存在</li><li class="">研究考察青少年使用哪些社交媒体</li><li class="">研究考察社交媒体何时出现</li><li class="right">研究考察社交媒体的影响有多大 <b>answer · 答案</b></li></ol><p class="muted">the extent to which 问的是“程度有多大”，不是“是否”。</p></div><div class="ex"><p class="k">2. choice</p><p>哪一句是正确的？</p><ol><li class="">We don't know the extent which it helps.</li><li class="">We don't know extent to which it helps.</li><li class="right">We don't know the extent to which it helps. <b>answer · 答案</b></li><li class="">We don't know the extent to which does it help.</li></ol><p class="muted">需要 the、介词 to，从句还要用陈述语序。</p></div><div class="ex"><p class="k">3. build</p><p>排列单词：社交媒体在多大程度上影响习惯</p><p>Tiles, in order · 词块（正确顺序）: the extent | to which | social media | shapes | habits</p><p>Answer · 答案: the extentto whichsocial mediashapeshabits</p><p class="muted">结构：the extent to which + 主语 + 谓语 + 宾语。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">the extent to which</span> <span class="r">/ðə ɪkˈstɛnt tə wɪtʃ/</span> <span class="m">在多大程度上</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">spending habits</span> <span class="r">/ˈspɛndɪŋ ˈhæbɪts/</span> <span class="m">消费习惯</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">adolescent</span> <span class="r">/ˌædəˈlɛsənt/</span> <span class="m">青少年</span> <span class="pos">noun</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l35" data-key="e18:card">
+  <header><span class="num">35 / 40</span> <span class="muted">Quick card · 小卡片 · level · 水平 c1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Reading practice · ielts.example.com):</span><br>Critics contend that the policy, while well-intentioned, is unlikely to curb emissions.</p>
+  <h2><span class="w" lang="en-US">curb emissions</span> <span class="r">/kɜːrb ɪˈmɪʃənz/</span> <span class="m">遏制排放</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">Critics contend that the policy, while well-intentioned, is unlikely to curb emissions.</span><br><span class="r">/ˈkrɪtɪks kənˈtɛnd ðæt ðə ˈpɑːləsi, waɪl ˌwɛl ɪnˈtɛnʃənd, ɪz ʌnˈlaɪkli tu kɜːrb ɪˈmɪʃənz/</span><br>批评者认为,这项政策虽然出发点是好的,但不太可能遏制排放。</p>
+  
+  <p class="h">Note · 说明</p><p>curb 作动词意为“抑制”,常接排放、通胀、开支等;emissions 常用复数。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. choice</p><p>选出与 “curb emissions” 意思最接近的一项:</p><ol><li class="">测量排放</li><li class="">忽视排放</li><li class="right">遏制排放 <b>answer · 答案</b></li><li class="">增加排放</li></ol><p class="muted">curb 表示控制、抑制,所以 curb emissions 即遏制排放。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">curb</span> <span class="r">/kɜːrb/</span> <span class="m">遏制,抑制</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">contend</span> <span class="r">/kənˈtɛnd/</span> <span class="m">主张,认为</span> <span class="pos">verb</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l36" data-key="e18:mini">
+  <header><span class="num">36 / 40</span> <span class="muted">Mini lesson · 小课 · level · 水平 c1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Reading practice · ielts.example.com):</span><br>Critics contend that the policy, while well-intentioned, is unlikely to curb emissions.</p>
+  <h2><span class="w" lang="en-US">be unlikely to curb</span> <span class="r">/bi ʌnˈlaɪkli tə kɝb/</span> <span class="m">不太可能遏制</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">Critics contend that the policy, while well-intentioned, is unlikely to curb emissions.</span><br><span class="r">/ˈkrɪtɪks kənˈtɛnd ðæt ðə ˈpɑləsi, waɪl ˌwɛl ɪnˈtɛnʃənd, ɪz ʌnˈlaɪkli tə kɝb ɪˈmɪʃənz/</span><br>批评者认为，这项政策虽然出发点良好，却不太可能遏制排放。</p>
+  <p class="h">Parts · 拆分</p><ul><li><span class="w" lang="en-US">critics</span> <span class="r">/ˈkrɪtɪks/</span> <span class="m">批评者</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">contend that</span> <span class="r">/kənˈtɛnd ðæt/</span> <span class="m">坚持认为</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">while well-intentioned</span> <span class="r">/waɪl ˌwɛl ɪnˈtɛnʃənd/</span> <span class="m">虽然用意良好</span> <span class="pos">adj</span></li><li><span class="w" lang="en-US">is unlikely to</span> <span class="r">/ɪz ʌnˈlaɪkli tə/</span> <span class="m">不太可能</span> <span class="pos">adj</span></li><li><span class="w" lang="en-US">curb</span> <span class="r">/kɝb/</span> <span class="m">遏制，控制</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">emissions</span> <span class="r">/ɪˈmɪʃənz/</span> <span class="m">排放（物）</span> <span class="pos">noun</span></li></ul>
+  <p class="h">Note · 说明</p><p>&quot;be unlikely to + 动词原形&quot;表示&quot;不太可能……&quot;，主语是事物本身：说 The policy is unlikely to work，不说 It is unlikely the policy to work。&quot;curb&quot;作动词意为&quot;遏制、限制&quot;，常搭配 curb emissions / inflation / spending，是雅思写作的高分词。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. listen</p><p>听句子，选出它的意思。</p><p>Says · 朗读: <span lang="en-US">The policy is unlikely to curb emissions.</span></p><ol><li class="right">这项政策不太可能遏制排放。 <b>answer · 答案</b></li><li class="">这项政策很可能减少排放。</li><li class="">这项政策会增加排放。</li><li class="">这项政策已经停止了排放。</li></ol><p class="muted">unlikely to curb = 不太可能遏制。</p></div><div class="ex"><p class="k">2. choice</p><p>选出语法正确的句子。</p><ol><li class="">It is unlikely the plan to curb spending.</li><li class="right">The plan is unlikely to curb spending. <b>answer · 答案</b></li><li class="">The plan unlikely to curbs spending.</li><li class="">The plan is unlikely curbing spending.</li></ol><p class="muted">be unlikely 后接 to + 动词原形。</p></div><div class="ex"><p class="k">3. build</p><p>排列单词：这项政策不太可能遏制排放。</p><p>Tiles, in order · 词块（正确顺序）: The policy | is | unlikely | to curb | emissions</p><p>Answer · 答案: The policyisunlikelyto curbemissions</p><p class="muted">结构：主语 + is unlikely + to + 动词原形 + 宾语。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">curb</span> <span class="r">/kɝb/</span> <span class="m">遏制，控制</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">contend</span> <span class="r">/kənˈtɛnd/</span> <span class="m">坚持认为，主张</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">well-intentioned</span> <span class="r">/ˌwɛl ɪnˈtɛnʃənd/</span> <span class="m">出于好意的</span> <span class="pos">adj</span></li><li><span class="w" lang="en-US">unlikely</span> <span class="r">/ʌnˈlaɪkli/</span> <span class="m">不太可能的</span> <span class="pos">adj</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l37" data-key="e19:card">
+  <header><span class="num">37 / 40</span> <span class="muted">Quick card · 小卡片 · level · 水平 c1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Video caption · tiktok.com):</span><br>Not me pulling an all-nighter for a quiz worth 2% of my grade.</p>
+  <h2><span class="w" lang="en-US">pull an all-nighter</span> <span class="r">/pʊl ən ɔl ˈnaɪtər/</span> <span class="m">熬通宵</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">Not me pulling an all-nighter for a quiz worth 2% of my grade.</span><br><span class="r">/nɑt mi ˈpʊlɪŋ ən ɔl ˈnaɪtər fɔr ə kwɪz wɜrθ tu pərˈsɛnt ʌv maɪ ɡreɪd/</span><br>我居然为了一个只占成绩2%的小测验熬通宵。</p>
+  
+  <p class="h">Note · 说明</p><p>pull an all-nighter 是固定搭配,动词用 pull,不用 do 或 make;all-nighter 前要加 an。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. choice</p><p>选出正确的句子:“我昨晚为了考试熬通宵。”</p><ol><li class="right">I pulled an all-nighter last night for the exam. <b>answer · 答案</b></li><li class="">I made an all-nighter last night for the exam.</li><li class="">I pulled all-nighter last night for the exam.</li><li class="">I did all-nighter last night for the exam.</li></ol><p class="muted">固定搭配是 pull an all-nighter,且需要冠词 an。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">all-nighter</span> <span class="r">/ɔl ˈnaɪtər/</span> <span class="m">通宵熬夜(的事)</span> <span class="pos">noun</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l38" data-key="e19:mini">
+  <header><span class="num">38 / 40</span> <span class="muted">Mini lesson · 小课 · level · 水平 c1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Video caption · tiktok.com):</span><br>Not me pulling an all-nighter for a quiz worth 2% of my grade.</p>
+  <h2><span class="w" lang="en-US">pull an all-nighter</span> <span class="r">/pʊl ən ˌɔlˈnaɪtər/</span> <span class="m">熬通宵（学习或工作）</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">Not me pulling an all-nighter for a quiz worth 2% of my grade.</span><br><span class="r">/nɑt mi ˈpʊlɪŋ ən ˌɔlˈnaɪtər fɔr ə kwɪz wɜrθ tu pərˈsɛnt əv maɪ ɡreɪd/</span><br>我居然为了一个只占总成绩2%的小测熬了个通宵（说的可不是我哦）。</p>
+  <p class="h">Parts · 拆分</p><ul><li><span class="w" lang="en-US">Not me</span> <span class="r">/nɑt mi/</span> <span class="m">“才不是我”——网络自嘲句式，其实就是在说自己</span> <span class="pos">small</span></li><li><span class="w" lang="en-US">pulling</span> <span class="r">/ˈpʊlɪŋ/</span> <span class="m">pull 的 -ing 形式，在这个短语里表示“熬”</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">an all-nighter</span> <span class="r">/ən ˌɔlˈnaɪtər/</span> <span class="m">一个通宵</span> <span class="pos">noun</span></li><li><span class="w" lang="en-US">worth</span> <span class="r">/wɜrθ/</span> <span class="m">值……；占……</span> <span class="pos">adj</span></li><li><span class="w" lang="en-US">2% of my grade</span> <span class="r">/tu pərˈsɛnt əv maɪ ɡreɪd/</span> <span class="m">我成绩的2%</span> <span class="pos">noun</span></li></ul>
+  <p class="h">Note · 说明</p><p>“pull an all-nighter”是固定搭配，意思是熬通宵，动词要用 pull，不能用 do 或 make，而且一定要带冠词 an。“Not me + 动词-ing”是网络上的反讽句式，嘴上说“不是我”，其实是在自嘲自己干了这件事。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. listen</p><p>听一听，选出意思。</p><p>Says · 朗读: <span lang="en-US">I pulled an all-nighter last night.</span></p><ol><li class="">我昨晚早早睡了。</li><li class="">我昨晚出去玩了。</li><li class="">我昨晚拉了一整夜的车。</li><li class="right">我昨晚熬了个通宵。 <b>answer · 答案</b></li></ol><p class="muted">pulled an all-nighter 就是熬了一整夜，跟“拉”没有关系。</p></div><div class="ex"><p class="k">2. choice</p><p>哪一句说法正确？</p><ol><li class="right">I pulled an all-nighter for the quiz. <b>answer · 答案</b></li><li class="">I did an all-nighter at the quiz.</li><li class="">I pulled all-nighter for the quiz.</li><li class="">I made all-nighter for the quiz.</li></ol><p class="muted">固定搭配是 pull an all-nighter，冠词 an 不能少，而且是为了某事用 for。</p></div><div class="ex"><p class="k">3. build</p><p>排列单词：“我为了小测熬了个通宵。”</p><p>Tiles, in order · 词块（正确顺序）: I | pulled | an | all-nighter | for | the quiz</p><p>Answer · 答案: Ipulledanall-nighterforthe quiz</p><p class="muted">主语 + pulled an all-nighter + for + 目的，是这个短语最常见的用法。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">pull an all-nighter</span> <span class="r">/pʊl ən ˌɔlˈnaɪtər/</span> <span class="m">熬通宵</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">worth</span> <span class="r">/wɜrθ/</span> <span class="m">值……；占（多少分）</span> <span class="pos">adj</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l39" data-key="e20:card">
+  <header><span class="num">39 / 40</span> <span class="muted">Quick card · 小卡片 · level · 水平 c1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Formal email · mail.example.com):</span><br>We appreciate your patience and remain available should you have any further questions.</p>
+  <h2><span class="w" lang="en-US">should you have any further questions</span> <span class="r">/ʃʊd ju hæv ˈeni ˈfɜrðər ˈkwɛstʃənz/</span> <span class="m">如果您还有任何其他问题</span> <span class="pos">small</span></h2>
+  <p class="sent"><span lang="en-US">We appreciate your patience and remain available should you have any further questions.</span><br><span class="r">/wi əˈpriʃiˌeɪt jʊr ˈpeɪʃəns ænd rɪˈmeɪn əˈveɪləbl ʃʊd ju hæv ˈeni ˈfɜrðər ˈkwɛstʃənz/</span><br>感谢您的耐心等待;如您还有任何其他问题,我们随时乐意解答。</p>
+  
+  <p class="h">Note · 说明</p><p>正式倒装表条件,等同 if you have...;省略 if,把 should 提到主语前。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. choice</p><p>哪个句子与 “If you have any questions, please call us.” 意思相同?</p><ol><li class="">Should have you any questions, please call us.</li><li class="right">Should you have any questions, please call us. <b>answer · 答案</b></li><li class="">Have you should any questions, please call us.</li><li class="">You should have any questions, please call us.</li></ol><p class="muted">正式条件倒装为 Should + 主语 + 动词原形。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">further</span> <span class="r">/ˈfɜrðər/</span> <span class="m">进一步的,其他的</span> <span class="pos">adj</span></li><li><span class="w" lang="en-US">remain</span> <span class="r">/rɪˈmeɪn/</span> <span class="m">保持,仍然</span> <span class="pos">verb</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<article class="lesson" id="l40" data-key="e20:mini">
+  <header><span class="num">40 / 40</span> <span class="muted">Mini lesson · 小课 · level · 水平 c1</span></header>
+  <p class="cap"><span class="muted">On screen · 屏幕上 (Formal email · mail.example.com):</span><br>We appreciate your patience and remain available should you have any further questions.</p>
+  <h2><span class="w" lang="en-US">should you have any further questions</span> <span class="r">/ʃʊd ju hæv ˈɛni ˈfɝðɚ ˈkwɛstʃənz/</span> <span class="m">如您还有任何问题</span> <span class="pos">verb</span></h2>
+  <p class="sent"><span lang="en-US">We appreciate your patience and remain available should you have any further questions.</span><br><span class="r">/wi əˈpriʃiˌeɪt jʊr ˈpeɪʃəns ænd rɪˈmeɪn əˈveɪləbl ʃʊd ju hæv ˈɛni ˈfɝðɚ ˈkwɛstʃənz/</span><br>感谢您的耐心等待，如您还有任何问题，我们随时为您解答。</p>
+  <p class="h">Parts · 拆分</p><ul><li><span class="w" lang="en-US">appreciate</span> <span class="r">/əˈpriʃiˌeɪt/</span> <span class="m">感谢；感激</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">remain</span> <span class="r">/rɪˈmeɪn/</span> <span class="m">仍然；保持</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">should you have</span> <span class="r">/ʃʊd ju hæv/</span> <span class="m">如果您有（倒装）</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">further</span> <span class="r">/ˈfɝðɚ/</span> <span class="m">更多的；进一步的</span> <span class="pos">adj</span></li><li><span class="w" lang="en-US">questions</span> <span class="r">/ˈkwɛstʃənz/</span> <span class="m">问题（复数）</span> <span class="pos">noun</span></li></ul>
+  <p class="h">Note · 说明</p><p>“should you have …” 是省略 if 的倒装条件句，等于 “if you have …”，语气更正式、更礼貌，常见于商务邮件结尾。注意 should 提到主语前，后面的动词用原形（have，不是 has），questions 用复数。</p>
+  <p class="h">Exercises · 练习</p><div class="ex"><p class="k">1. listen</p><p>听句子，选出正确意思。</p><p>Says · 朗读: <span lang="en-US">Should you have any questions, please contact us.</span></p><ol><li class="">您应该还有问题。</li><li class="">我们没有更多问题了。</li><li class="right">如果您还有问题，请联系我们。 <b>answer · 答案</b></li><li class="">您为什么还有问题？</li></ol><p class="muted">句首的 Should you have 表示“如果您有”，不是“您应该”。</p></div><div class="ex"><p class="k">2. choice</p><p>哪一句与 “If you need help, call us.” 意思相同且更正式？</p><ol><li class="right">Should you need help, call us. <b>answer · 答案</b></li><li class="">Should you needs help, call us.</li><li class="">Should need you help, call us.</li><li class="">You should need help, call us.</li></ol><p class="muted">倒装时 should 放在主语前，动词用原形 need。</p></div><div class="ex"><p class="k">3. build</p><p>按顺序排列：如您有问题，我们随时为您效劳。</p><p>Tiles, in order · 词块（正确顺序）: We | remain | available | should | you | have | questions</p><p>Answer · 答案: Weremainavailableshouldyouhavequestions</p><p class="muted">remain available = 随时待命；should you have 引出条件。</p></div>
+  <p class="h">Words it keeps · 收藏的词</p><ul><li><span class="w" lang="en-US">appreciate</span> <span class="r">/əˈpriʃiˌeɪt/</span> <span class="m">感谢；感激</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">remain</span> <span class="r">/rɪˈmeɪn/</span> <span class="m">仍然；保持</span> <span class="pos">verb</span></li><li><span class="w" lang="en-US">further</span> <span class="r">/ˈfɝðɚ/</span> <span class="m">更多的；进一步的</span> <span class="pos">adj</span></li></ul>
+  <div class="verdict" role="group" aria-label="Your verdict · 你的判断">
+    <button type="button" class="ok" data-v="ok">All correct · 全对</button>
+    <button type="button" class="bad" data-v="wrong">Something's wrong · 有问题</button>
+  </div>
+  <fieldset class="problems" hidden><legend>What's wrong? · 哪里有问题？</legend>
+    <label><input type="checkbox" value="meaning"> A word or its meaning · 词语或释义</label><label><input type="checkbox" value="reading"> The reading (pinyin, article, IPA) · 读音（拼音、冠词、音标）</label><label><input type="checkbox" value="translation"> The sentence's translation · 句子的翻译</label><label><input type="checkbox" value="note"> The note · 说明</label><label><input type="checkbox" value="exercise"> An exercise or its answer · 练习或答案</label><label><input type="checkbox" value="unnatural"> Correct but unnatural · 没错，但不地道</label><label><input type="checkbox" value="level"> Too easy or too hard (not an error) · 太难或太简单（不算错）</label>
+    <label class="note">Say what, and what it should be · 请写出问题和正确说法<textarea rows="3"></textarea></label>
+  </fieldset>
+</article>
+<section class="send"><h2>Send your answers · 发送结果</h2>
+  <p>Copy this and send it to whoever asked you (a message is fine), or download it as a file. · 复制下面的内容发给邀请你的人（发消息就可以），或下载为文件。</p>
+  <textarea id="out" rows="6" readonly aria-label="Your answers · 你的结果"></textarea>
+  <p><button type="button" id="copy">Copy · 复制</button> <button type="button" id="dl">Download · 下载</button> <span id="copied" class="muted" aria-live="polite"></span></p>
+</section>
+</main>
+<script>
+const KIT = {"course":"en","version":40,"keys":["e01:card","e01:mini","e02:card","e02:mini","e03:card","e03:mini","e04:card","e04:mini","e05:card","e05:mini","e06:card","e06:mini","e07:card","e07:mini","e08:card","e08:mini","e09:card","e09:mini","e10:card","e10:mini","e11:card","e11:mini","e12:card","e12:mini","e13:card","e13:mini","e14:card","e14:mini","e15:card","e15:mini","e16:card","e16:mini","e17:card","e17:mini","e18:card","e18:mini","e19:card","e19:mini","e20:card","e20:mini"]};
+const STORE = "seaglass-review-" + KIT.course;
+let state = {};
+try { state = JSON.parse(localStorage.getItem(STORE) || "{}"); } catch {}
+const keep = () => { try { localStorage.setItem(STORE, JSON.stringify(state)); } catch {} draw(); };
+const who = document.getElementById("who");
+who.value = state.who || ""; who.oninput = () => { state.who = who.value; keep(); };
+for (const el of document.querySelectorAll(".lesson")) {
+  const key = el.dataset.key, set = el.querySelector(".problems"), note = set.querySelector("textarea");
+  const a = () => (state[key] ??= {});
+  const show = () => {
+    const v = state[key]?.v;
+    for (const b of el.querySelectorAll(".verdict button")) b.setAttribute("aria-pressed", String(b.dataset.v === v));
+    set.hidden = v !== "wrong"; el.classList.toggle("done", !!v);
+  };
+  for (const b of el.querySelectorAll(".verdict button")) b.onclick = () => { a().v = b.dataset.v; show(); keep(); };
+  for (const c of set.querySelectorAll("input")) {
+    c.checked = (state[key]?.p || []).includes(c.value);
+    c.onchange = () => { a().p = [...set.querySelectorAll("input:checked")].map((x) => x.value); keep(); };
+  }
+  note.value = state[key]?.note || ""; note.oninput = () => { a().note = note.value; keep(); };
+  show();
+}
+function answers() {
+  const marks = {};
+  for (const k of KIT.keys) if (state[k]?.v) marks[k] = state[k];
+  return { kit: KIT.course, version: KIT.version, who: state.who || "", at: new Date().toISOString(), marks };
+}
+function draw() {
+  const n = KIT.keys.filter((k) => state[k]?.v).length;
+  document.getElementById("progress").textContent = "Reviewed · 已审核" + " " + n + " / " + KIT.keys.length;
+  document.getElementById("out").value = JSON.stringify(answers());
+}
+document.getElementById("copy").onclick = async () => {
+  const out = document.getElementById("out");
+  try { await navigator.clipboard.writeText(out.value); } catch { out.select(); document.execCommand("copy"); }
+  document.getElementById("copied").textContent = "Copied · 已复制";
+};
+document.getElementById("dl").onclick = () => {
+  const a = document.createElement("a");
+  a.href = URL.createObjectURL(new Blob([document.getElementById("out").value], { type: "application/json" }));
+  a.download = "seaglass-review-" + KIT.course + "-" + (state.who || "answers").replace(/[^\p{L}\p{N}]+/gu, "-") + ".json";
+  a.click();
+};
+draw();
+</script></body></html>

@@ -5,6 +5,7 @@ var LANGUAGES = {
   zh: {
     name: "Chinese",
     nativeName: "\u4E2D\u6587",
+    from: "en",
     speech: "zh-CN",
     ocr: ["zh-Hans", "en-US"],
     script: "cjk",
@@ -22,6 +23,7 @@ var LANGUAGES = {
   de: {
     name: "German",
     nativeName: "Deutsch",
+    from: "en",
     speech: "de-DE",
     ocr: ["de-DE", "en-US"],
     script: "spaced",
@@ -36,6 +38,28 @@ var LANGUAGES = {
     ].join("\n"),
     placement: "dict",
     sample: "Jeden Morgen trinke ich einen Kaffee und fahre dann mit der U-Bahn zur Arbeit. Am Wochenende gehe ich gern mit Freunden ins Kino."
+  },
+  // English for Chinese speakers (decided 2026-12-03): the first language taught from a language
+  // other than English. Meanings, lessons and the interface are in Chinese.
+  en: {
+    name: "English",
+    nativeName: "English",
+    from: "zh",
+    speech: "en-US",
+    ocr: ["en-US", "zh-Hans"],
+    script: "spaced",
+    levels: CEFR,
+    exercises: ["choice", "listen", "build"],
+    joiner: ", ",
+    reading: "the word's pronunciation in IPA between slashes (/\u02C8\xE6pl/)",
+    rules: [
+      "- The learner is a Chinese speaker. Write every meaning, translation, note, exercise prompt, explanation and any option that isn't English in Simplified Chinese.",
+      "- Standard American spelling. The pinyin field holds the IPA pronunciation between slashes.",
+      "- Teach what Chinese speakers find hard when the phrase turns on it: articles (a, an, the), plural -s, verb tense and agreement, prepositions, and word order in questions. Teach a phrasal verb or collocation as one phrase.",
+      '- Never use the "pinyin" kind. Build tiles are English words, in order.'
+    ].join("\n"),
+    placement: "dict",
+    sample: "Every morning I drink a cup of coffee, then take the subway to work. On weekends I like to watch movies with my friends."
   }
 };
 var LANGUAGE_CODES = Object.keys(LANGUAGES);
@@ -91,16 +115,21 @@ var ZH_STOP = new Set(
 );
 var NO_RANK = 6e4;
 var card = (dict, w, from) => {
-  const [reading, meaning, rank = NO_RANK] = dict.words[w];
-  return { word: w, reading: String(reading), meaning: String(meaning), rank: Number(rank) || NO_RANK, from };
+  const [reading, meaning, rank = NO_RANK, pos] = dict.words[w];
+  const c2 = { word: w, reading: String(reading), meaning: String(meaning), rank: Number(rank) || NO_RANK, from };
+  if (pos) c2.pos = String(pos);
+  return c2;
 };
-function germanWord(token, dict) {
+function spacedWord(token, dict) {
   for (const t of [token, token.toLowerCase(), token[0].toUpperCase() + token.slice(1)]) {
     if (dict.words[t]) return t;
     const lemma = dict.forms?.[t];
     if (lemma && dict.words[lemma]) return lemma;
   }
   return null;
+}
+function fromChinese(text, dict, stop) {
+  return segment(text, { words: dict.en }).filter((w) => !stop.has(w) && dict.words[dict.en[w]]).map((w) => [w, dict.en[w]]);
 }
 function fromEnglish(text, dict, stop) {
   const out = [];
@@ -119,20 +148,22 @@ function instantCards(text, dict, { level = "hsk1", known = /* @__PURE__ */ new 
   const add = (w, from) => {
     if (!found.has(w)) found.set(w, card(dict, w, from));
   };
-  const cjk = languageOf(dict.pair.split("-")[0]).script === "cjk";
+  const [learning, learner] = dict.pair.split("-");
+  const cjk = languageOf(learning).script === "cjk";
+  const fromOwn = (t) => learner === "zh" ? fromChinese(t, dict, stop) : fromEnglish(t, dict, stop);
   if (cjk) {
     for (const w of segment(text, dict)) if (!ZH_STOP.has(w)) add(w, w);
     for (const [token, w] of fromEnglish(text, dict, stop)) if (!ZH_STOP.has(w)) add(w, token);
   } else {
     const own = new Set((dict.stop ?? []).map((w) => w.toLowerCase()));
-    const tokens = [...text.matchAll(new RegExp("\\p{L}[\\p{L}'\u2019-]*", "gu"))].map((m) => m[0]);
-    const native = tokens.filter((t) => t.length > 1 && !own.has(t.toLowerCase())).map((t) => [t, germanWord(t, dict)]);
-    const english = fromEnglish(text, dict, stop);
+    const tokens = [...text.matchAll(new RegExp("\\p{Script=Latin}[\\p{Script=Latin}'\u2019-]*", "gu"))].map((m) => m[0]);
+    const native = tokens.filter((t) => t.length > 1 && !own.has(t.toLowerCase())).map((t) => [t, spacedWord(t, dict)]);
+    const theirs = fromOwn(text);
     const nativeHits = native.filter(([, w]) => w).length;
-    if (nativeHits >= english.length) {
+    if (nativeHits >= theirs.length) {
       for (const [token, w] of native) if (w && !own.has(w.toLowerCase())) add(w, token);
     } else {
-      for (const [token, w] of english) add(w, token);
+      for (const [token, w] of theirs) add(w, token);
     }
   }
   const grammar = (c2) => stop.has(c2.meaning.split(/[;,(]/)[0].trim().toLowerCase().replace(/^to /, "")) ? 0.8 : 0;
