@@ -21,7 +21,7 @@ form.addEventListener("submit", async (e) => {
   input.removeAttribute("aria-invalid");
   const button = form.querySelector("button");
   button.disabled = true;
-  say("Adding you…", "");
+  say("Signing you up…", "");
   try {
     const res = await fetch(`${supabaseUrl}/rest/v1/rpc/join_waitlist`, {
       method: "POST",
@@ -30,7 +30,7 @@ form.addEventListener("submit", async (e) => {
     });
     if (res.ok) {
       form.reset();
-      say("You're on the list. We'll email you when there's room.", "ok");
+      say("You're signed up. We'll email you the beta.", "ok");
     } else {
       const body = await res.json().catch(() => ({}));
       say(body.message || "Something went wrong. Try again in a moment.", "err");
